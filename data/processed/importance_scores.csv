@@ -1,0 +1,1140 @@
+sentence_id,sentence,importance_score,length_chars,length_words,importance_category
+1,History of Sri Lanka,1.0,20,4,High
+2,"The history of Sri Lanka covers Sri Lanka and its
+surrounding regions of South Asia, Southeast Asia and the
+Indian Ocean.",0.6287603438215383,121,21,Medium
+3,"Prehistoric Sri Lanka goes back 125,000 years and possibly
+even as far back as 500,000 years.[1]",0.4123291447631628,96,16,Low
+4,The earliest humans,0.64236898880266,19,3,Medium
+5,"found in Sri Lanka date to Prehistoric times about 35,000
+years ago.",0.595958457620838,68,12,Medium
+6,"Little is known about the history before the
+Indo-Aryan Settlement in the 6th century BC.",0.5726468217802838,89,15,Medium
+7,"The earliest
+documents of the settlement on the Island and its early
+history are found in the national chronicles of the
+Mahāvamsa, Dipavamsa, and the Culavamsa.[2][3]
+According to the Mahāvamsa, a chronicle written in Pāḷi, The location of Sri Lanka
+the preceding inhabitants of Sri Lanka were said to be
+Yakkhas and Nagas.[4]",0.49224335278183506,327,53,Low
+8,"Sinhalese history traditionally starts
+in 543 BC with the arrival of Prince Vijaya, a semi-legendary prince who sailed with 700 followers
+to the island, after being expelled from the Vanga Kingdom, in present-day Bengal.[5]",0.44357606447997966,223,34,Low
+9,thereafter established the Sinhala Kingdom ushering in the historical period of Sri Lanka.,0.6914441527198473,90,13,Medium
+10,"During
+the Anuradhapura period (377 BCE–1017) Buddhism was introduced in the 3rd century BCE by
+Mahinda, son of Indian emperor Ashoka.[6]
+Due to the island's close proximity to Southern India, Dravidian influence on Sri Lankan politics
+and trade had been very active since the third century BC.",0.5276109863916713,294,47,Medium
+11,"Trade relations between the
+Anuradhapura Kingdom and southern India existed very probably from an early time.[7][8]",0.4541775624134556,115,16,Low
+12,"South
+Indian attempts at usurping power of the Anuradhapura Kingdom appears to have been at least
+motivated by the prospect of influencing the country's lucrative external trade.[7]",0.5213533795746982,181,27,Medium
+13,"From about the
+fifth century AD onwards, Tamil mercenaries were brought to the island for the service of the
+Sinhalese monarchs.[7][9]",0.5108112339212513,134,21,Medium
+14,"This would play a small part in the fall of the Anuradhapura Kingdom in
+the 11th century with the Chola conquest.",0.6032405501524131,113,21,Medium
+15,"Invasion of the Anuradhapura Kingdom by Rajaraja I began in 993 AD when he sent a large army
+to conquer the kingdom and absorb it into the Chola Empire.[10]",0.39668491687781704,156,29,Low
+16,"By 1017 most of the island was
+conquered and incorporated as a province of the vast empire beginning the Polonnaruwa period
+(1017–1232) of Sri Lanka.[11][12][13]",0.48171027337365,161,25,Low
+17,"However the Chola occupation would be overthrown in 1070
+through a campaign of Sinhalese Resistance led by Prince Kitti (later Vijayabahu I of
+Polonnaruwa).[14]",0.4777028875464052,160,24,Low
+18,"From the 10th century more permanent settlements of Tamils began to appear
+in Sri Lanka.",0.551434548825157,88,15,Medium
+19,"While not extensive, these settlements formed the nucleus for later settlements
+around that of Northern Sri Lanka which would later form the Sri Lankan Tamil community of
+today.[9]
+The Sinhalese Kingdom now located in Polonnaruwa lasted less than two centuries.",0.5120283246369417,261,40,Medium
+20,"During its later
+turbulent stages it was once again invaded from the Indian mainland in 1215, forcing the Sinhalese
+to abandon their tranditional center of administration in the North central region of the island and
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 1/34
+flee south into the mountainous interior.",0.50002524843884,314,43,Medium
+21,"This invasion saw a catastrophic decline in Sinhalese
+power and began the Transitional period (1232–1597), which was characterised by the succession
+of capitals followed by the creation of the Jaffna Kingdom as a buffer state by the South Indian
+Pandyans.",0.5569807716534354,255,40,Medium
+22,"The Crisis of the Sixteenth Century (1521–1597), started with the Vijayabā Kollaya, the division of
+the Sinhalese Kingdom, now at Kotte.",0.5482456551864457,136,21,Medium
+23,"The country was divided among three brothers resulting in a
+series of Wars of Succession.",0.5377672895142022,89,15,Medium
+24,"It was also at this time that the Portuguese intruded into the internal
+affairs of Sri Lanka, establishing control over the maritime regions of the island and seeking to
+control its lucrative external trade.",0.5661035228161023,207,34,Medium
+25,"The Crisis culminated in the collapse of the short lived but
+influential Kingdom of Sitawaka, and with Portuguese dominance, if not control by 1597, over two
+of three kingdoms that had existed at the start of the century, including the Jaffna Kingdom.[15]
+The Kingdom of Kandy was the only independent Sinhalese kingdom to survive thus beginning the
+Kandyan period
+(1597–1815).[16]
+The Portuguese lost their possessions in Sri Lanka due to Dutch intervention in the Eighty Years'
+War, and the Dutch too were soon replaced by the British.",0.43775658923636385,537,87,Low
+26,"Following the Kandyan Wars and an
+internal struggle between the Sinhalese monarch at the time and the Kandyan aristocracy, the
+island was united for the final time and came under British colonial rule in 1815 beginning the
+British Ceylon period (1815–1948).",0.6259006813915843,257,41,Medium
+27,"Armed resistance against the British took place in the 1818 and
+the 1848.",0.4692011741841829,73,13,Low
+28,"Native sovereignty was once again achieved when Independence was granted in 1948 as
+a Dominion of the British Empire.",0.5996848952664184,117,19,Medium
+29,In 1972 Sri Lanka became a Republic.,0.6751588569573154,36,7,Medium
+30,"A constitution was
+introduced in 1978 which created Sri Lanka a unitary semi-presidential constitutional republic.",0.664288218045307,114,15,Medium
+31,"In
+the 1970s and 80s the country suffered from armed uprisings in 1971 and 1987–89 and a Civil War
+which lasted 25 years ending in 2009.",0.5056760493520006,136,26,Medium
+32,"Sri Lanka lies on the Indian
+Plate, a major tectonic plate
+that was formerly part of the
+Indo-Australian Plate.[17]",0.4779360798082595,115,19,Low
+33,"It is
+in the Indian Ocean southwest
+of the Bay of Bengal, between
+latitudes 5° and 10°N, and
+longitudes 79° and 82°E.[18][19",0.565671294844311,124,22,Medium
+34,"Sri Lanka is separated from the
+mainland portion of the Indian
+subcontinent by the Gulf of
+Mannar and Palk Strait.",0.5892563939431157,114,20,Medium
+35,"According to Hindu mythology,
+a land bridge existed between
+the Indian mainland and Sri
+Lanka.",0.5350827321235518,94,15,Medium
+36,"It now amounts to only
+a chain of limestone shoals
+remaining above sea level.[20]",0.4537449127558381,81,14,Low
+37,"Topographic map of Sri Lanka Precipitation and irrigation map of Sri
+Legends claim that it was Lanka
+passable on foot up to 1480 AD,
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 2/34
+until cyclones deepened the channel.[21][22]",0.6267442638867732,233,31,Medium
+38,"Portions are still as shallow as 1 metre (3 ft), hindering
+navigation.[23]",0.3403632928813634,74,12,Low
+39,"The island consists mostly of flat to rolling coastal plains, with mountains rising
+only in the south-central part.",0.5133610626904505,115,18,Medium
+40,"The highest point is Pidurutalagala, reaching 2,524 metres (8,281 ft)
+above sea level.",0.5094572007335225,86,13,Medium
+41,Sri Lanka has 103 rivers.,0.6185479564841312,25,5,Medium
+42,"The longest of these is the
+Mahaweli River, extending 335 kilometres
+(208 mi).[24]",0.4170913482191944,82,13,Low
+43,"These waterways give rise to 51
+natural waterfalls of 10 meters or more.",0.4502965769125956,72,13,Low
+44,"The highest
+is Bambarakanda Falls, with a height of 263 metres
+(863 ft).[25]",0.4696091552209713,76,13,Low
+45,"Sri Lanka's coastline is 1,585 km
+long.[26]",0.5726360687917172,43,7,Medium
+46,"Sri Lanka claims an Exclusive economic
+Rama's Bridge, a shoal ""connecting"" zone (EEZ) extending 200 nautical miles, which is
+(northwestern) Sri Lanka (Talaimannar on Mannar approximately 6.7 times Sri Lanka's land area.",0.5158794758656025,219,32,Medium
+47,"The
+island in that district) and (southern) India coastline and adjacent waters support highly
+(Dhanushkodi (extinct)/Rameswaram in
+productive marine ecosystems such as fringing coral
+Ramanathapuram district) between the Gulf of
+reefs and shallow beds of coastal and estuarine
+Mannar (southwest) from the Palk Strait
+seagrasses.[27]",0.5132309726130869,332,45,Medium
+48,Sri Lanka has 45 estuaries and 40 lagoons.[26],0.4588681847005003,46,8,Low
+49,"Sri
+Lanka's mangrove ecosystem spans over 7,000 hectares and played a vital role in buffering the
+force of the waves in the 2004 Indian Ocean tsunami.[28]",0.4677132557466554,154,26,Low
+50,"The island is rich in minerals such as
+ilmenite, feldspar, graphite, silica, kaolinite, mica and thorium.[29][30]",0.4362864870249907,113,16,Low
+51,"Existence of petroleum and
+gas in the Gulf of Mannar has also been confirmed and the extraction of recoverable quantities is
+underway.[31]
+Lying within the Indomalayan realm, Sri Lanka is one of 25 biodiversity hotspots in the world.[32]",0.46156950410273956,237,38,Low
+52,"Although the country is relatively small in size, it has the highest biodiversity density in Asia.[33]",0.5014063749408981,102,16,Medium
+53,"A
+remarkably high proportion of the species among its flora and fauna, 27% of the 3,210 flowering
+plants and 22% of the mammals (see List), are endemic.[34]",0.49879466377671317,156,27,Low
+54,"Sri Lanka has declared 24 wildlife
+reserves, which are home to a wide range of native species such as Asian elephants, leopards, sloth
+bears, the unique small loris, a variety of deer, the purple-faced langur, the endangered wild boar,
+porcupines and Indian pangolins.[35]",0.48138009337178406,272,43,Low
+55,Flowering acacias flourish on the arid Jaffna Peninsula.,0.31894144207064606,56,8,Low
+56,"Among the trees of the dry-land forests are
+valuable species such as satinwood, ebony, ironwood, mahogany and teak.",0.4077884317873101,115,18,Low
+57,"The wet zone is a
+tropical evergreen forest with tall trees, broad foliage, and a dense undergrowth of vines and
+creepers.",0.3715116435363206,122,21,Low
+58,"Subtropical evergreen forests resembling those of temperate climates flourish in the
+higher altitudes.[36]",0.3982258623079814,106,13,Low
+59,"Yala National Park in the southeast protects herds of elephant, deer, and
+peacocks.",0.5441782845504328,83,13,Medium
+60,"The Wilpattu National Park in the northwest, the largest national park, preserves the
+habitats of many water birds such as storks, pelicans, ibis, and spoonbills.",0.4492216997417701,162,25,Low
+61,"The island has four
+biosphere reserves: Bundala, Hurulu Forest Reserve, the Kanneliya-Dediyagala-Nakiyadeniya, and
+Sinharaja.[37]",0.5778181659091256,129,14,Medium
+62,"Of these, Sinharaja forest reserve is home to 26 endemic birds and 20 rainforest
+species, including the elusive red-faced malkoha, the green-billed coucal and the Sri Lanka blue
+magpie.",0.5289857876063373,185,29,Medium
+63,"During the Mahaweli Development programme of the 1970s and 1980s in northern Sri Lanka, the
+government set aside four areas of land totalling 1,900 km2 (730 sq mi) as national parks.",0.3806381898714227,182,31,Low
+64,"Sri
+Lanka's forest cover, which was around 49% in 1920, had fallen to approximately 24% by
+2009.[38][39]",0.47251499224888743,104,17,Low
+65,"Periodization of Sri Lanka history:
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 4/34",0.7467273753694363,91,7,High
+66,"Span Span
+Dates Period Period Subperiod Main government
+(years) (years)
+300,000 Stone Age –
+BP–~1000 300,000
+BC Bronze Age –
+Prehistoric Sri
+Unknown
+Lanka
+~1000
+BC–543 Iron Age – 457
+BC
+543 BC– Pre-
+– 106
+437 BC Anuradhapura
+437 BC– Ancient Sri Early
+463 AD Lanka Anuradhapura
+Middle
+463–691 Anuradhapura 1454 228
+Anuradhapura
+Late
+691–1017 326
+Anuradhapura
+1017–
+Chola conquest 53
+1055– High
+Polonnaruwa 215 141
+1196 Polonnaruwa
+Post-classical
+Sri Lanka
+1196– Late
+36 Monarchy
+1232 Polonnaruwa
+1232–
+Dambadeniya 109
+1341–
+Transitional 365 Gampola 71
+1412–
+Kotte 180
+1592–
+Early Kandyan 115
+Early Modern
+Sri Lanka
+1707–
+Kandyan 223 Middle Kandyan 53
+1760–
+Late Kandyan 55
+1815–
+Post-Kandyan 18
+Colebrooke–
+1833– Modern Sri
+British Ceylon 133 Cameron 94 Colonial monarchy
+1927 Lanka
+Reforms era
+1927– Donoughmore
+1948 Reforms era
+1948– Constitutional
+Dominion 24
+1972 monarchy
+Contemporary Sri Lanka since
+77 Unitary semi-
+Sri Lanka 1948
+1972– presidential
+Republic 53
+present constitutional
+republic
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 5/34
+Prehistoric Sri Lanka
+Pre Iron Age (Pre ~1000 BC)
+The pre-history of Sri Lanka goes back 125,000 years and possibly even as far back as 500,000
+years.[1]",0.5719116125424124,1209,182,Medium
+67,"The era spans the Palaeolithic, Mesolithic and early Iron Ages.",0.5453613241356626,63,10,Medium
+68,"Among the Paleolithic
+human settlements discovered in Sri Lanka, Pahiyangala (named after the Chinese traveller monk
+Faxian), which dates back to 37,000 BP, Batadombalena (28,500 BP) and Belilena (12,000 BP) are
+the most important.[40][41]",0.5829373264169829,239,34,Medium
+69,"In these caves, archaeologists have found the remains of anatomically
+modern humans which they have named Balangoda Man, and other evidence suggesting that they
+may have engaged in agriculture and kept domestic dogs for driving game.[42][43]
+One of the first written references to the island is found in the Indian epic Ramayana, which
+provides details of a kingdom named Lanka that was created by the divine sculptor Vishwakarma
+for Kubera, the Lord of Wealth.[44][45]",0.5045778740392811,469,74,Medium
+70,"It is said that Kubera was overthrown by his demon
+stepbrother Ravana, the powerful emperor who built a mythical flying machine named Dandu
+Monara.[46]",0.40672567808398613,151,24,Low
+71,"The modern city of Wariyapola is described as Ravana's airport.[47]
+Early inhabitants of Sri Lanka were probably ancestors of the Vedda people,[48] an indigenous
+people numbering approximately 2,500 living in modern-day Sri Lanka.",0.5043052541526829,230,33,Medium
+72,"The 19th-century Irish
+historian James Emerson Tennent theorized that Galle, a city in southern Sri Lanka, was the
+ancient seaport of Tarshish from which the mythological King Solomon is said to have drawn ivory,
+peacocks, and other valuables.",0.5503054850256728,243,38,Medium
+73,Iron Age (~1000 BC–543 BC),0.5604273153319168,26,5,Medium
+74,"The protohistoric Early Iron Age appears to have established itself in South India by at least as
+early as 1200 BCE, if not earlier[49][50]",0.5346807601097859,139,24,Medium
+75,"The earliest manifestation of this in Sri Lanka is
+radiocarbon-dated to c. 1000–800 BCE at Anuradhapura and Aligala shelter in
+Sigiriya.[51][52][53][54]",0.5284663760899919,152,21,Medium
+76,"It is very likely that further investigations will push back the Sri Lankan
+lower boundary to match that of South India.[55]",0.5337783524418508,124,21,Medium
+77,"Archaeological evidence for the beginnings of the
+Iron Age in Sri Lanka is found at Anuradhapura, where a large city–settlement was founded before
+900 BCE.",0.5444675610271634,155,25,Medium
+78,"The settlement was about 15 hectares in 900 BCE, but by 700 BCE it had expanded to 50",0.39787333295733013,85,18,Low
+79,"A similar site from the same period has also been discovered near Aligala in
+Sigiriya.[57]",0.5384097278703232,90,15,Medium
+80,"The hunter-gatherer people known as the Wanniyala-Aetto or Veddas, who still live in the central,
+Uva and north-eastern parts of the island, are probably direct descendants of the first inhabitants,
+Balangoda Man.",0.4415689453690199,213,32,Low
+81,"They may have migrated to the island from the mainland around the time humans
+spread from Africa to the Indian subcontinent.",0.5562522039673257,124,21,Medium
+82,"Achievements include the construction of the
+largest reservoirs and dams of the ancient world as well as enormous pyramid-like stupa
+architecture.",0.5437804239734717,146,21,Medium
+83,"This phase of Sri Lankan culture may have seen the introduction of early
+Buddhism.[58]",0.5969236964768676,86,14,Medium
+84,"Early mythical history recorded in Buddhist scriptures refers to three visits by the
+Buddha to the island to see the Naga Kings, snakes that can take the form of a human at will.[59]",0.47792237501891,182,33,Low
+85,"The earliest surviving chronicles from the island, the Dipavamsa and the Mahavamsa, say that
+tribes of Yakkhas, Nagas and Devas inhabited the island prior to the Indo-Aryan migration.",0.47362339344289084,183,28,Low
+86,"https://en.wikipedia.org/wiki/History_of_Sri_Lanka 6/34
+Pre-Anuradhapura period (543–377 BCE)
+Indo-Aryan syncretism
+The Pali chronicles, the Dipavamsa, Mahavamsa, Thupavamsa and the Chulavamsa, as well as a
+large collection of stone inscriptions,[60] the Indian Epigraphical records, the Burmese versions of
+the chronicles etc., provide information on the history of Sri Lanka from about the 6th century
+BCE.[61]",0.6343375605580379,412,52,Medium
+87,"The Mahavamsa, written around 400 CE by the monk Mahanama, using the Deepavamsa, the
+Attakatha and other written sources available to him, correlates well with Indian histories of the
+period.",0.5689282907439434,191,30,Medium
+88,"Indeed, Emperor Ashoka's reign is recorded in the Mahavamsa.",0.5513341875985361,60,9,Medium
+89,"The Mahavamsa account of
+the period prior to Asoka's coronation, 218 years after the Buddha's death, seems to be part legend.",0.4776842279485986,125,21,Low
+90,Proper historical records begin with the arrival of Vijaya and his 700 followers from Vanga.,0.49684499935956467,92,15,Low
+91,"A
+detailed description of the dynastic accounts from Vijaya's time is provided in the Mahavamsa.[62]
+H. W. Codrington puts it, 'It is possible and even probable that Vijaya ('The Conqueror') himself is
+a composite character combining in his person...two conquests' of ancient Sri Lanka.",0.2818253936041857,286,44,Low
+92,"Vijaya is an
+Indian prince, the eldest son of King Sinhabahu (""Man with Lion arms"") and his sister Queen
+Sinhasivali.",0.390343289159986,117,20,Low
+93,"Both these Sinhalese leaders were born of a mythical union between a lion and a
+human princess.",0.5591742758995482,95,17,Medium
+94,"The Mahavamsa states that Vijaya landed on the same day as the death of the
+Buddha (See Geiger's preface to Mahavamsa).",0.4694913994540223,119,21,Low
+95,"The story of Vijaya and Kuveni (the local reigning
+queen) is reminiscent of Greek legend and may have a common source in ancient Proto-Indo-
+European folk tales.",0.5354838607656655,161,27,Medium
+96,"According to the Mahavamsa, Vijaya landed on Sri Lanka near Mahathitha (Manthota or
+Mannar[63]), and named[64] on the island of Tambaparni (""copper-colored sand"").",0.2961471093173065,163,23,Low
+97,This name is,0.5299207705043415,12,3,Medium
+98,attested to in Ptolemy's map of the ancient world.,0.5711019757562277,50,9,Medium
+99,"The Mahavamsa also describes the Buddha
+visiting Sri Lanka three times.",0.44263591593060525,71,11,Low
+100,"Firstly, to stop a war between a Naga king and his son in law who
+were fighting over a ruby chair.",0.3874080395456968,98,21,Low
+101,"It is said that on his last visit he left his foot mark on Siri Pada
+(""Adam's Peak"").",0.5332160343926959,85,18,Medium
+102,"Tamirabharani is the old name for the second longest river in Sri Lanka (known as Malwatu Oya in
+Sinhala and Aruvi Aru in Tamil).",0.3288374596169933,129,24,Low
+103,"This river was a main supply route connecting the capital,
+Anuradhapura, to Mahathitha (now Mannar).",0.4836162933077932,100,15,Low
+104,"The waterway was used by Greek and Chinese ships
+traveling the southern Silk Route.",0.4713990007100135,83,14,Low
+105,Mahathir was an ancient port linking Sri Lanka to India and the Persian Gulf.[65,0.5279753229454545,80,14,Medium
+106,The present day Sinhalese are a mixture of the Indo Aryans and the Indigenous[66],0.631956616962207,81,14,Medium
+107,"The Sinhalese
+are recognized as a distinct ethnic group from other groups in neighboring south India based on
+the Indo-Aryan language, culture, Theravada Buddhism, genetics and the physical anthropology.
+Anuradhapura period (377 BCE–1017)
+In the early ages of the Anuradhapura Kingdom, the economy was based on farming and early
+settlements were mainly made near the rivers of the east, north central, and north east areas which
+had the water necessary for farming the whole year round.",0.11830922959580886,486,76,Low
+108,"The king was the ruler of country and
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 7/34
+responsible for the law, the army, and being the protector
+of faith.",0.4246227624954735,162,22,Low
+109,"Devanampiya Tissa (250–210 BCE) was Sinhalese
+and was friends with the King of the Maurya clan.",0.5299355295082564,95,16,Medium
+110,"His links
+with Emperor Asoka led to the introduction of Buddhism
+by Mahinda (son of Asoka) around 247 BCE.",0.5168604225186556,106,19,Medium
+111,"Sangamitta
+(sister of Mahinda) brought a Bodhi sapling via Jambukola
+(west of Kankesanthurai).",0.48218572414262045,94,13,Low
+112,"This king's reign was crucial to
+Theravada Buddhism and for Sri Lanka.
+The Mauryan-Sanskrit text Arthashastra referred to the
+pearls and gems of Sri Lanka.",0.5749247686130806,155,25,Medium
+113,"A kind of pearl, kauleya
+(Sanskrit: कौलेय) was referred in that text and also
+mentioned it collected from Mayurgrām of Sinhala.",0.4198180741924585,127,21,Low
+114,"Pandyan Kingdom coin depicting a
+Pārsamudra(पारसमुद्र), a gem, was also being collected
+from Sinhala.[67]",0.5092221108854507,105,14,Medium
+115,"temple between hill symbols and
+elephant, Pandyas, Sri Lanka, 1st
+century CE.",0.40034514984869385,77,12,Low
+116,"Ellalan (205–161 BCE) was a Tamil King who ruled ""Pihiti
+Rata"" (Sri Lanka north of the Mahaweli) after killing King
+Asela.",0.0,122,21,Low
+117,"During Ellalan's time Kelani Tissa was a sub-king of Maya Rata (in the south-west) and
+Kavan Tissa was a regional sub-king of Ruhuna (in the south-east).",0.3593617152492664,153,26,Low
+118,"Kavan Tissa built Tissa Maha
+Vihara, Dighavapi Tank and many shrines in Seruvila.",0.38678773969544794,81,13,Low
+119,"Dutugemunu (161–137 BCE), the eldest son
+of King Kavan Tissa, at 25 years of age defeated the South Indian Tamil invader Elara (over 64
+years of age) in single combat, described in the Mahavamsa.",0.36268544293088517,195,34,Low
+120,"The Ruwanwelisaya, built by
+Dutugemunu,",0.5087883015918113,39,5,Medium
+121,is a dagaba of pyramid-like proportions and was considered an engineering marvel.,0.4756369432626992,81,12,Low
+122,"Pulahatta (or Pulahatha), the first of the Five Dravidians, was deposed by Bahiya.",0.5621124773146203,82,13,Medium
+123,"He in turn was
+deposed by Panaya Mara who was deposed by Pilaya Mara, murdered by Dathika in 88 BCE.",0.3002099468306884,100,20,Low
+124,"Mara
+was deposed by Valagamba I (89–77 BCE) which ended Tamil rule.",0.5607238658891482,67,12,Medium
+125,"The Mahavihara Theravada
+Abhayagiri (""pro-Mahayana"") doctrinal disputes arose at this time.",0.5545413191492278,91,11,Medium
+126,"The Tripitaka was written in
+Pali at Aluvihara, Matale.",0.5808939423249754,55,9,Medium
+127,"Chora Naga (63–51 BCE), a Mahanagan, was poisoned by his consort
+Anula who became queen.",0.4991798737788901,88,15,Low
+128,"Queen Anula (48–44 BCE), the widow of Chora Naga and of Kuda Tissa,
+was the first Queen of Lanka.",0.4413128766510977,97,19,Low
+129,"She had many lovers who were poisoned by her and was killed by
+Kuttakanna Tissa.",0.40905285673698455,80,15,Low
+130,"Vasabha (67–111 CE), named on the Vallipuram gold plate, fortified
+Anuradhapura and built eleven tanks as well as pronouncing many edicts.",0.47638490849681125,138,21,Low
+131,"Gajabahu I (114–136)
+invaded the Chola kingdom and brought back captives as well as recovering the relic of the tooth of
+the Buddha.",0.5830684707089119,132,23,Medium
+132,"A Sangam Period classic, Manimekalai, attributes the origin of the first Pallava King
+from a liaison between the daughter of a Naga king of Manipallava named Pilli Valai (Pilivalai)
+with a Chola king, Killivalavan, out of which union was born a prince, who was lost in ship wreck
+and found with a twig (pallava) of Cephalandra Indica (Tondai) around his ankle and hence
+named Tondai-man.",0.4293438515834566,387,65,Low
+133,"Another version states ""Pallava"" was born from the union of the Brahmin
+Ashvatthama with a Naga Princess also supposedly supported in the sixth verse of the Bahur plates
+which states ""From Ashvatthama was born the king named Pallava"".[68]
+There was intense Roman trade with the ancient Tamil country (present day Southern India) and
+Sri Lanka,[69] establishing trading settlements which remained long after the fall of the Western
+Roman
+Empire.[70]
+It was in the first century AD where Saint Thomas the Apostle introduced Sri Lanka's first
+monotheistic religion, Christianity, according to a local Christian tradition[71]
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 8/34
+During the reign of Mahasena (274–301) the Theravada
+(Maha Vihara) was persecuted and the Mahayanan branch
+of Buddhism appeared.",0.4372624788695868,806,115,Low
+134,"Later the King returned to the
+Maha Vihara.",0.560198550771237,43,8,Medium
+135,"Pandu (429) was the first of seven Pandiyan
+rulers, ending with Pithya in 455.",0.5059344373419666,78,14,Medium
+136,"Dhatusena (459–477)
+""Kalaweva"" and his son Kashyapa (477–495) built the
+famous Sigiriya rock palace where some 700 rock graffiti
+give a glimpse of ancient Sinhala.",0.5192815316894263,163,25,Medium
+137,"Sri Lankan imitations of 4th-century
+Roman coins, 4th to 8th centuries.",0.5097376218079042,71,11,Medium
+138,"Decline
+In 993, when Raja Raja Chola sent a large Chola army
+which conquered the Anuradhapura Kingdom, in the
+north, and added it to the sovereignty of the Chola
+Empire.[72]",0.5933597132958068,173,30,Medium
+139,"The whole island was subsequently conquered
+and incorporated as a province of the vast Chola empire
+during the reign of his son Rajendra Chola.[73][74][75][76]
+Polonnaruwa period (1056–1232)
+The Kingdom of Polonnaruwa was the second major
+Sinhalese kingdom of Sri Lanka.",0.2719680657323866,270,40,Low
+140,"It lasted from 1055 under
+Vijayabahu I to 1212 under the rule of Lilavati.",0.46989316062487513,74,14,Low
+141,"The
+Kingdom of Polonnaruwa came into being after the
+Anuradhapura Kingdom was invaded by Chola forces
+under Rajaraja I and led to formation of the Kingdom of
+Ruhuna, where the Sinhalese Kings ruled during Chola
+occupation.",0.6004057671862012,222,36,Medium
+142,"Decline
+Sadayavarman Sundara Pandyan I invaded Sri Lanka in
+the 13th century and defeated Chandrabanu the usurper of
+the Jaffna Kingdom in northern Sri Lanka.[77]",0.6064520039828226,162,25,Medium
+143,"Ambassador from Sri Lanka (獅子國
+Shiziguo) to China (Liang dynasty),
+Sadayavarman Sundara Pandyan I forced Candrabhanu to
+Wanghuitu (王会图), circa 650 CE
+submit to the Pandyan rule and to pay tributes to the
+Pandyan Dynasty.",0.4971338541504691,220,35,Low
+144,"But later on when Candrabhanu became
+powerful enough he again invaded the Singhalese kingdom but he was defeated by the brother of
+Sadayavarman Sundara Pandyan I called Veera Pandyan I and Candrabhanu died.[77]",0.2886551226657713,210,33,Low
+145,"Sri Lanka
+was invaded for the 3rd time by the Pandyan Dynasty under the leadership of Arya Cakravarti who
+established the Jaffna kingdom.[77]",0.5982782567718791,141,23,Medium
+146,"https://en.wikipedia.org/wiki/History_of_Sri_Lanka 9/34
+Transitional period (1232–1505)
+Jaffna Kingdom
+Also known as the Aryacakravarti dynasty, was a",0.2965334789555053,150,15,Low
+147,centred around the Jaffna,0.5630549451360385,25,4,Medium
+148,"In 1247, the Malay kingdom of
+Tambralinga which was a vassal of the Srivijaya
+Empire led by their king Chandrabhanu [79] briefly
+invaded Sri Lanka especially the Jaffna Kingdom,",0.3925899258201921,177,29,Low
+149,from Insular Southeast Asia,0.6872022041518132,27,4,Medium
+150,"They were then
+expelled by the South Indian Pandyan Dynasty.[80",0.5039984777141676,63,10,Medium
+151,"However, this temporary invasion permanently
+introduced the presence of various Malayo-
+Polynesian merchant ethnic groups, from
+Sumatrans (Indonesia) to Lucoes (Philippines) into
+Sri Lanka.[81]",0.46976064585401134,193,24,Low
+152,Kingdom of Dambadeniya,0.6937506687673649,22,3,Medium
+153,"After defeating Kalinga Magha, King Vijayabahu III
+established his Kingdom in Dambadeniya.",0.5483095405891056,90,12,Medium
+154,"After the
+death of King Vijayabahu III, his son King
+Parakramabahu the II ascended the throne.",0.5587094726976877,94,16,Medium
+155,"He Ptolemic map of Ceylon (1482)
+defeated the Kalinga Magha after 40 year.",0.6251505023068851,74,13,Medium
+156,"He also
+constructed a temple for the tooth relic in
+Dambadeniya.",0.5443215523098632,64,11,Medium
+157,"]
+Kingdom Of Yapahuwa",0.5930728615125765,21,4,Medium
+158,"After the death of King Parakramabahu II, his son became the King of the Dambadeniya Kingdom.",0.5519065206860617,93,16,Medium
+159,"Within 2 years, he was killed due to a conspiracy that had been planned in the royal palace.",0.5094316887410412,92,18,Medium
+160,"After
+that his brother King Buwanekabahu I became the king.",0.4625820771927531,59,10,Low
+161,"King Buwanekabahu went on to establish
+Yapahuwa as his kingdom.",0.5408119666003741,63,10,Medium
+162,"The palace and fortress here were built by King Buvanekabahu I in the
+year 1273.Following the death of King Buvenakabahu in 1284, the Pandyans of South India
+invaded Sri Lanka once again, and succeeded in capturing Sacred Tooth Relic.",0.42759659636285435,234,39,Low
+163,"Following its
+capture, Yapahuwa was largely abandoned and inhabited by Buddhist monks and religious
+ascetics.[83]
+Kingdom of Gampola
+It was established by king Buwanekabahu IV, he is said to be the son of Sawulu Vijayabahu.",0.45288383029886453,223,35,Low
+164,"During
+this time, a Muslim traveller and geographer named Ibn Battuta came to Sri Lanka and wrote a
+book about it.",0.6219039431314495,114,21,Medium
+165,"The Gadaladeniya Viharaya is the main building made in the Gampola Kingdom
+period.",0.44539184364732937,82,13,Low
+166,The Lankatilaka Viharaya is also a main building built in Gampola.,0.5108375892853848,66,11,Medium
+167,Kingdom of Kotte,0.7074632593046295,16,3,High
+168,"After winning the battle, Parakramabahu VI sent an officer named Alagakkonar to check the new
+kingdom of Kotte.",0.5037774089198148,111,18,Medium
+169,"Kingdom of Sitawaka
+The kingdom of Sithawaka lasted for a short span of time during the Portuguese era.",0.48012368045280623,103,18,Low
+170,"Vannimai
+Vannimai, also called Vanni Nadu, were feudal land divisions ruled by Vanniar chiefs south of the
+Jaffna peninsula in northern Sri Lanka.",0.1633335740456591,146,23,Low
+171,"Pandara Vanniyan allied with the Kandy Nayakars led a
+rebellion against the British and Dutch colonial powers in Sri Lanka in 1802.",0.5126030824179676,131,22,Medium
+172,"He was able to
+liberate Mullaitivu and other parts of northern Vanni from Dutch rule.",0.5758518449018447,85,15,Medium
+173,"In 1803, Pandara Vanniyan
+was defeated by the British and Vanni came under British rule.[84]",0.546943700198245,92,15,Medium
+174,Crisis of the Sixteenth Century (1505–1594),0.6665233637667508,43,6,Medium
+175,"The first Europeans to visit Sri Lanka in modern times
+were the Portuguese: Lourenço de Almeida arrived in 1505
+and found that the island, divided into seven warring
+kingdoms, was unable to fend off intruders.",0.5678669075195544,209,35,Medium
+176,"The
+Portuguese founded a fort at the port city of Colombo in
+1517 and gradually extended their control over the coastal
+areas.",0.6285949375562357,126,22,Medium
+177,"In 1592, the Sinhalese moved their capital to the
+inland city of Kandy, a location more secure against attack
+A Portuguese (later Dutch) fort in
+from invaders.",0.5779422469634667,159,27,Medium
+178,"Intermittent warfare continued through the
+Batticaloa, Eastern Province built in the
+16th century.
+16th century.",0.5517729517006326,112,15,Medium
+179,"Many lowland Sinhalese converted to Christianity due to
+missionary campaigns by the Portuguese while the coastal Moors were religiously persecuted and
+forced to retreat to the Central highlands.",0.5434776535503048,194,28,Medium
+180,"The Buddhist majority disliked the Portuguese
+occupation and its influences, welcoming any power who might rescue them.",0.5895163632549296,119,17,Medium
+181,"When the Dutch
+captain Joris van Spilbergen landed in 1602, the king of Kandy appealed to him for help.[85]
+Dutch intervention
+Rajasinghe II, the king of Kandy, made a treaty with the Dutch in 1638 to get rid of the Portuguese
+who ruled most of the coastal areas of the island.",0.45086711783536015,277,51,Low
+182,"The main conditions of the treaty were that the
+Dutch were to hand over the coastal areas they had captured to the Kandyan king in return for a
+Dutch trade monopoly over the island.",0.49242531021581354,181,34,Low
+183,The agreement was breached by both parties.,0.5352605781207255,43,7,Medium
+184,"The Dutch
+captured Colombo in 1656 and the last Portuguese strongholds near Jaffnapatnam in 1658.",0.5873951781279996,97,15,Medium
+185,"By
+1660 they controlled the whole island except the land-locked kingdom of Kandy.",0.597707821270571,81,13,Medium
+186,"The Dutch
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 11/34
+(Protestants) persecuted the Catholics and the remaining Portuguese settlers but left Buddhists,
+Hindus and Muslims alone.",0.5350654430046802,189,20,Medium
+187,"The Dutch levied far heavier taxes on the people than the Portuguese
+had done.[85]",0.458888636463068,82,14,Low
+188,"Kandyan period (1594–1815)
+After the invasion of the Portuguese, Konappu Bandara
+(King Vimaladharmasuriya) intelligently won the battle
+and became the first king of the kingdom of Kandy.",0.6238769056904921,186,27,Medium
+189,"He
+built The Temple of the Sacred Tooth Relic.",0.5441186160060343,46,9,Medium
+190,"ended with the death of the last king, Sri Vikrama
+Rajasinha in 1832.[86]",0.6368887598061721,73,13,Medium
+191,"Colonial Sri Lanka (1815–1948)
+During the Napoleonic Wars, Great Britain, fearing that
+French control of the Netherlands (and thus the Dutch
+East Indies, i.e. Indonesia) might deliver the island to the
+French, occupied its coastal areas with little difficulty in
+1796.",0.4126265386920465,268,41,Low
+192,"In 1802, the Treaty of Amiens formally ceded the On the top: illustration from Delineatio
+characterum quorundam incognitorum,
+Dutch part of the island to Britain and it became a crown
+quos in insula Ceylano spectandos
+colony.",0.49553629739814575,225,36,Low
+193,"In 1803, the British invaded the Kingdom of Kandy
+praebet tumulus quidam sepulchralis
+in the first Kandyan War, but were repulsed.",0.5638362235504154,130,21,Medium
+194,"In 1815 Kandy
+published in Acta Eruditorum, 1733
+was annexed in the second Kandyan War, finally ending Sri
+Lankan independence.",0.5957908375049482,127,20,Medium
+195,"Following the suppression of the Uva Rebellion, the Kandyan
+peasantry were stripped of their lands by the Crown Lands
+(Encroachments) Ordinance No. 12 of 1840 (sometimes called the
+Crown Lands Ordinance or the Waste Lands Ordinance),[87] a
+modern enclosure movement, and reduced to penury.",0.32940578668917064,289,44,Low
+196,"The British
+found that the uplands of Sri Lanka were very suitable for coffee, tea
+and rubber cultivation.",0.547281365123525,106,18,Medium
+197,"By the mid-19th century, Ceylon tea had
+become a staple of the British market, bringing great wealth to a",0.5767563609989105,105,19,Medium
+198,number of European tea planters,0.6396876994771623,31,5,Medium
+199,"The planters imported large
+numbers of Tamil workers as indentured labourers from south India
+to work the estates, who soon made up 10% of the island's
+population.[85]",0.4685724406174113,167,27,Low
+200,"Late 19th-century German
+The British colonial administration favoured the Eurasian Burghers, map of Ceylon.",0.5251989434661626,107,14,Medium
+201,"certain high-caste Sinhalese and the Tamils, who were mainly
+concentrated to the north of the country.",0.5053009598096511,102,16,Medium
+202,"Nevertheless, the British
+also introduced democratic elements to Sri Lanka for the first time in its history and the Burghers
+were given a degree of self-government as early as 1833.",0.5968170099628547,182,30,Medium
+203,"It was not until 1909 that constitutional
+development began, with a partly elected assembly, and not until 1920 that elected members
+outnumbered official appointees.",0.5023404090457935,165,24,Medium
+204,"Universal suffrage was introduced in 1931 over the protests of the
+Sinhalese, Tamil and Burgher elite who objected to the common people being allowed to vote.[85]",0.6090627663538988,162,26,Medium
+205,"Independence movement
+Ceylon National Congress (CNC) was founded to agitate for
+greater autonomy, although the party was soon split along
+ethnic and caste lines.",0.4228537904548251,161,24,Low
+206,"Historian K. M. de Silva has stated
+that the refusal of the Ceylon Tamils to accept minority
+status is one of the main causes of the break up of the CNC.",0.4647982470520207,153,31,Low
+207,"The CNC did not seek independence (or ""Swaraj"").",0.5543832923858826,48,8,Medium
+208,"What
+may be called the independence movement broke into two
+streams: the ""constitutionalists"", who sought independence
+by gradual modification of the status of Ceylon; and the
+more radical groups associated with the Colombo Youth Sorting tea in Ceylon in the 1880s
+League, Labour movement of Goonasinghe, and the Jaffna
+Youth Congress.",0.5556310607454246,335,51,Medium
+209,"These organizations were the first to raise
+the cry of ""Swaraj"" (""outright independence"") following the Indian example when Jawaharlal
+Nehru, Sarojini Naidu and other Indian leaders visited Ceylon in 1926.[88]",0.5198036841636415,209,30,Medium
+210,"The efforts of the
+constitutionalists",0.6087724356626029,37,5,Medium
+211,"led to the arrival of the Donoughmore Commission reforms in 1931 and the
+Soulbury Commission recommendations, which essentially upheld the 1944 draft constitution of
+the Board of ministers headed by D. S. Senanayake.[88]",0.5397780983761405,220,33,Medium
+212,"The Marxist Lanka Sama Samaja Party
+(LSSP), which grew out of the Youth Leagues in 1935, made the demand for outright independence
+a cornerstone of their policy.[89]",0.43457676184291466,165,27,Low
+213,"Its deputies in the State Council, N.M. Perera and Philip
+Gunawardena, were aided in this struggle by other less radical members like Colvin R. De Silva,
+Leslie Goonewardene, Vivienne Goonewardene, Edmund Samarkody and Natesa Iyer.",0.40707778574881126,231,35,Low
+214,"They also
+demanded the replacement of English as the official language by Sinhala and Tamil.",0.5457004649613341,92,15,Medium
+215,"The Marxist
+groups were a tiny minority",0.5646056947616606,39,7,Medium
+216,"and yet their movement was viewed with great interest by the British
+administration.",0.510460075049535,84,13,Medium
+217,"The ineffective attempts to rouse the public against the British Raj in revolt would
+have led to certain bloodshed and a delay in independence.",0.5500818861163631,143,24,Medium
+218,"British state papers released in the
+1950s show that the Marxist movement had a very negative impact on the policy makers at the
+Colonial office.[85]
+The Soulbury Commission was the most important result of the agitation for constitutional reform
+in the 1930s.",0.5369943393948914,260,42,Medium
+219,"The Tamil organization was by then led by G. G. Ponnambalam, who had rejected the
+""Ceylonese identity"".[90]",0.4278814451384105,107,17,Low
+220,"Ponnamblam had declared himself a ""proud Dravidian"" and proclaimed
+an independent identity for the Tamils.",0.5617574178490122,106,15,Medium
+221,"He attacked the Sinhalese and criticized their historical
+chronicle known as the Mahavamsa.",0.6201020795963623,91,13,Medium
+222,"The first Sinhalese-Tamil riot came in 1939.[88][91]
+Ponnambalam opposed universal franchise, supported the caste system, and claimed that the
+protection of minority rights requires that minorities (35% of the population in 1931) having an
+equal number of seats in parliament to that of the Sinhalese (65% of the population).",0.31044573773144624,325,49,Low
+223,"This ""50-50""
+or ""balanced representation"" policy became the hall mark of Tamil politics of the time.",0.5516784940755777,100,16,Medium
+224,"Ponnambalam also accused the British of having established colonization in ""traditional Tamil
+areas"", and having favoured the Buddhists by the Buddhist temporalities act.",0.4995416802177164,170,23,Low
+225,"Commission rejected the submissions by Ponnambalam and even criticized what they described as
+their unacceptable communal character.",0.21038306467553647,132,17,Low
+226,"Sinhalese writers pointed to the large immigration of
+Tamils to the southern urban centres, especially after the opening of the Jaffna-Colombo railway.",0.5816466515246315,151,22,Medium
+227,"Meanwhile, Senanayake, Baron Jayatilleke, Oliver Gunatilleke and others lobbied the Soulbury
+Commission without confronting them officially.",0.4700525578671553,140,16,Low
+228,"The unofficial submissions contained what was to
+later become the draft constitution of 1944.[88]
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 13/34
+The close collaboration of the D. S. Senanayake government with the war-time British
+administration led to the support of Lord Louis Mountbatten.",0.509822802344784,300,38,Medium
+229,"His dispatches and a telegram to the
+Colonial office supporting Independence for Ceylon have been cited by historians as having helped
+the Senanayake government to secure the independence of Sri Lanka.",0.6617275308660847,201,31,Medium
+230,"The shrewd cooperation
+with the British as well as diverting the needs of the war market to Ceylonese markets as a supply
+point, managed by Oliver Goonatilleke, also led to a very favourable fiscal situation for the newly
+independent government.[85]
+The Second World War
+Sri Lanka was a front-line British base against the Japanese during World War II.",0.6339343234867936,352,58,Medium
+231,"Sri Lankan
+opposition to the war was led by the Marxist organizations, and the leaders of the LSSP pro-
+independence group were arrested by the Colonial authorities.",0.5830792236974783,165,27,Medium
+232,"On 5 April 1942, the Indian Ocean
+raid saw the Japanese Navy bomb Colombo.",0.5781101833437261,74,14,Medium
+233,"The Japanese attack led to the flight of Indian
+merchants, dominant in the Colombo commercial sector, which removed a major political problem
+facing the Senanayake government.[88]",0.5267195425552158,179,26,Medium
+234,"Marxist leaders also escaped to India where they
+participated in the independence struggle there.",0.5667209762870247,97,14,Medium
+235,"The movement in Ceylon was minuscule, limited
+to the English-educated intelligentsia and trade unions, mainly in the urban centres.",0.5448180873701405,131,19,Medium
+236,"These groups
+were led by Robert Gunawardena, Philip's brother.",0.445283681232925,62,9,Low
+237,"In stark contrast to this ""heroic"" but ineffective
+approach to the war, the Senanayake government took advantage to further its rapport with the
+commanding elite.",0.43789216122946717,162,25,Low
+238,"Ceylon became crucial to the British Empire in the war, with Lord Louis
+Mountbatten using Colombo as his headquarters for the Eastern Theatre.",0.584149989431499,142,23,Medium
+239,"Oliver Goonatilleka
+successfully exploited the markets for the country's rubber and other agricultural products to
+replenish the treasury.",0.5768494481450304,138,18,Medium
+240,"Nonetheless, the Sinhalese continued to push for independence and the
+Sinhalese sovereignty, using the opportunities offered by the war, pushed to establish a special
+relationship with Britain.[85]",0.5903534096198133,197,27,Medium
+241,"Meanwhile, the Marxists, identifying the war as an imperialist sideshow and desiring a proletarian
+revolution, chose a path of agitation disproportionate to their negligible combat strength and
+diametrically opposed to the ""constitutionalist"" approach of Senanayake and other ethnic
+Sinhalese leaders.",0.44959352121896723,301,40,Low
+242,"A small garrison on the Cocos Islands manned by Ceylonese mutinied against
+British rule.",0.6560200132093085,88,14,Medium
+243,"It has been claimed that the LSSP had some hand in the action, though this is far from
+clear.",0.4480074554054061,93,19,Low
+244,"Three of the participants were the only British colony subjects to be shot for mutiny during
+World War II.[92]",0.5741444389918124,110,19,Medium
+245,"Two members of the Governing Party, Junius Richard Jayawardene and Dudley
+Senanayake, held discussions with the Japanese to collaborate in fighting the British.",0.5400531429562391,160,23,Medium
+246,"Sri Lankans
+in Singapore and Malaysia formed the 'Lanka Regiment' of the anti-British Indian National
+Army.[85]",0.6196131348809555,111,16,Medium
+247,The constitutionalists led by Senanayake succeeded in winning independence.,0.6764687185547562,75,9,Medium
+248,"The Soulbury
+constitution was essentially what Senanayake's board of ministers had drafted in 1944.",0.46481595785671853,99,14,Low
+249,"The
+promise of Dominion status and independence itself had been given by the Colonial Office.",0.5738210059631647,93,15,Medium
+250,"The Sinhalese leader Don Stephen Senanayake left the CNC on the issue of independence,
+disagreeing with the revised aim of 'the achieving of freedom', although his real reasons were more
+subtle.[93]",0.5368361017886332,198,31,Medium
+251,"He subsequently formed the United National Party (UNP) in 1946,[94] when a new
+constitution was agreed on, based on the behind-the-curtain lobbying of the Soulbury commission.
+At the elections of 1947, the UNP won a minority of seats in parliament, but cobbled together a
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 14/34
+coalition with the Sinhala Maha Sabha party of Solomon Bandaranaike and the Tamil Congress of
+G.G. Ponnambalam.",0.33110296671791906,440,63,Low
+252,"The successful inclusions of the Tamil-communalist leader Ponnambalam,
+and his Sinhalese counterpart Bandaranaike were a remarkable political balancing act by
+Senanayake.",0.5457269257469242,170,21,Medium
+253,"The vacuum in Tamil Nationalist politics, created by Ponnamblam's transition to a
+moderate, opened the field for the Tamil Arasu Kachchi (""Federal party""), a Tamil sovereignty
+party led by S. J. V. Chelvanaykam who was the lawyer son of a Christian minister.[85]
+Sri Lanka (1948–present)
+Dominion
+Dominion status followed on 4 February 1948 with military treaties with Britain, as the upper
+ranks of the armed forces were initially British, and British air and sea bases remaining intact.",0.5371618540893247,488,77,Medium
+254,"This
+was later raised to independence itself and Senanayake became the first Prime Minister of Sri
+Lanka.",0.6374765898478083,105,17,Medium
+255,"In 1949, with the concurrence of the leaders of the Ceylon Tamils, the UNP government
+disenfranchised the Indian Tamil plantation workers.[88][95]",0.522923210483953,146,21,Medium
+256,"This was the price that Senanayake
+had to pay to obtain the support of the Kandyan Sinhalese, who felt threatened by the
+demographics of the tea estates where the inclusion of the ""Indian Tamils"" would have meant
+electoral defeat for the Kandyan leaders.",0.4994906562327537,254,43,Low
+257,"Senanayake died in 1952 after falling from a horse and
+was succeeded by his son Dudley Senanayake, the then minister of Agriculture.",0.5351154127750776,132,22,Medium
+258,"In 1953 he resigned
+following a massive Hartal (""general strike"") by the Left parties against the UNP.",0.4206375151741009,102,17,Low
+259,"He was followed
+by John Kotelawala, a senior politician and an uncle of Dudley Senanayake.",0.5113046063378326,90,15,Medium
+260,Kotelawala did not,0.5498936033949926,18,3,Medium
+261,have the enormous personal prestige or the adroit political acumen of D. S. Senanayake.[96],0.5632071737192743,91,14,Medium
+262,"He
+brought to the fore the issue of national languages that D. S. Senanayake had adroitly kept on the
+back burner, antagonising the Tamils and the Sinhalese by stating conflicting policies with regard
+to the status of Sinhala and Tamil as official languages.",0.5304341729976644,258,43,Medium
+263,"He also antagonized the Buddhist lobby by
+attacking politically active Buddhist Monks who were Bandaranaike's supporters.",0.47940533864798035,121,16,Low
+264,"In 1956, Sinhala was established as the official language, with Tamil as a second language.",0.5626565574517948,91,15,Medium
+265,"Appeals
+to the Judicial Committee of the Privy Council in London were abolished and plantations were
+nationalised to fulfil the election pledges of the Marxist program and to ""prevent the ongoing dis-
+investment by the owning companies"".",0.4588911665780248,237,37,Low
+266,"In 1956, the Sinhala Only Act came into being.",0.5479400383839523,46,9,Medium
+267,"This
+established Sinhala as the first and preferred language in commerce and education.",0.5728679959960931,87,13,Medium
+268,"The Act took
+effect immediately.",0.5912150191840696,32,5,Medium
+269,"As a consequence vast numbers of people, mostly Burghers, left the country to
+live abroad as they felt discriminated against.",0.3864413247892757,125,20,Low
+270,"In 1958, the first major riots between Sinhalese and
+Tamils flared up in Colombo as a direct result of the government's language policy.[85]
+1971 Uprising
+The leftist Sinhalese Janatha Vimukthi Peramuna drew worldwide attention when it launched an
+insurrection against the Bandaranayake government in April 1971.",0.22969406166206413,312,46,Low
+271,"Although the insurgents were
+young, poorly armed, and inadequately trained, they succeeded in seizing and holding major areas
+in Southern and Central provinces before they were defeated by the security forces.",0.47023514782987297,209,31,Low
+272,"Their attempt
+to seize power created a major crisis for the government and forced a fundamental reassessment of
+the nation's security needs.[85]",0.5014510736384687,144,22,Medium
+273,"The movement was started in the late 1960s by Rohana Wijeweera, who became a Maoist and
+participated in the pro-Beijing branch of the Ceylon Communist Party,",0.3887088348978756,157,26,Low
+274,"He was increasingly at odds
+with party leaders and impatient with its lack of revolutionary purpose.",0.42130778479474706,100,16,Low
+275,"success in working
+with youth groups and his popularity as a public speaker led him to organize his own movement in
+1967.",0.5364056659816029,121,22,Medium
+276,"Initially identified simply as the New Left, this group drew on students and unemployed
+youths from rural areas, most of them in the sixteen-to-twenty-five-age-group.",0.3268236989542719,166,24,Low
+277,"Many of these new
+recruits were members of minority so called 'lower' castes (Karava and Durava) who felt that their
+economic interests had been neglected by the nation's leftist coalitions.",0.3694020547696093,190,30,Low
+278,"The standard program of
+indoctrination, the so-called Five Lectures, included discussions of Indian imperialism, the",0.4258901392459309,116,15,Low
+279,"crisis, the failure of the island's communist and socialist parties, and the need",0.5244646830214,81,13,Medium
+280,"for a sudden, violent seizure of power",0.5535246346224093,38,7,Medium
+281,"Between 1967 and 1970, the group expanded rapidly,
+gaining control of the student socialist movement at a number of major university campuses and
+winning recruits and sympathizers within the armed forces.",0.4088521342837429,204,31,Low
+282,"Some of these latter supporters
+actually provided sketches of police stations, airports, and military facilities that were important to
+the initial success of the revolt.",0.3559891774332722,170,25,Low
+283,"In order to draw the newer members more tightly into the
+organization and to prepare them for a coming confrontation, Wijeweera opened ""education
+camps"" in several remote areas along the south and southwestern coasts.",0.4371078255928507,217,34,Low
+284,"These camps provided
+training in Marxism–Leninism and in basic military skills.[97]",0.4982121048079037,83,11,Low
+285,"While developing secret cells and regional commands, Wijeweera's group also began to take a more
+public role during the elections of 1970.",0.5191541825699326,138,22,Medium
+286,"His cadres campaigned openly for the United Front of
+Sirimavo R. D. Bandaranaike, but at the same time they distributed posters and pamphlets
+promising violent rebellion if Bandaranaike did not address the interests of the proletariat.",0.3518350449385314,235,36,Low
+287,"In a
+manifesto issued during this period, the group used the name Janatha Vimukthi Peramuna for the
+first time.",0.4488485077856381,111,19,Low
+288,"Because of the subversive tone of these publications, the United National Party
+government had Wijeweera detained during the elections, but the victorious Bandaranaike ordered
+his release in July 1970.",0.4397561180024532,201,29,Low
+289,"In the politically tolerant atmosphere of the next few months, as the new
+government attempted to win over a wide variety of unorthodox leftist groups, the JVP intensified
+both the public campaign and the private preparations for a revolt.",0.34012967893368307,239,39,Low
+290,"Although their group was
+relatively small, the members hoped to immobilize the government by selective kidnapping and
+sudden, simultaneous strikes against the security forces throughout the island.",0.47612251449149695,197,27,Low
+291,"Some of the
+necessary weapons had been bought with funds supplied by the members.",0.5198249792978614,81,14,Medium
+292,"For the most part,
+however, they relied on raids against police stations and army camps to secure weapons, and they
+manufactured their own bombs.",0.44666101256254787,145,24,Low
+293,"Wijeweera was arrested and sent to Jaffna Prison, where he
+remained throughout the revolt.",0.5109362637687012,90,14,Medium
+294,"In response to his arrest and the growing pressure of police
+investigations, other JVP leaders decided to act immediately, and they agreed to begin the uprising
+at 11:00 P.M. on 5 April 1971.",0.3379451355113758,191,33,Low
+295,"Rebel groups armed with shotguns, bombs, and Molotov cocktails
+launched simultaneous attacks against seventy- four police stations around the island and cut
+power to major urban areas.",0.41572382108502925,184,27,Low
+296,The attacks were most successful in the south.,0.6025484582902643,46,8,Medium
+297,"By 10 April, the rebels
+had taken control of Matara District and the city of Ambalangoda in Galle District and came close
+to capturing the remaining areas of Southern Province.",0.36277905718428777,176,30,Low
+298,The new government was ill-prepared for the crisis that confronted it.,0.5195003866331919,70,11,Medium
+299,"Bandaranaike was caught off
+guard by the scale of the uprising and was forced to call on India to provide basic security
+functions.",0.5306588261215394,131,23,Medium
+300,"Indian frigates patrolled the coast and Indian troops guarded Bandaranaike
+International Airport at Katunayaka while Indian Air Force helicopters assisted the
+counteroffensive.",0.4720705353881381,176,22,Low
+301,"Sri Lanka's all-volunteer army had no combat experience since World War II and
+no training in counterinsurgency warfare.",0.5656389304571549,120,18,Medium
+302,"Although the police were able to defend some areas
+unassisted",0.5326840777230231,61,10,Medium
+303,", in many places the government deployed personnel from all three services in a ground
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 16/34
+force capacity.",0.5062115903511958,159,19,Medium
+304,"Royal Ceylon Air Force helicopters delivered relief supplies to beleaguered police
+stations while combined service patrols drove the insurgents out of urban areas and into the
+countryside.",0.4331095060108679,188,27,Low
+305,"After two weeks of fighting, the government regained control of all but a few remote
+areas.",0.5605254627079505,91,16,Medium
+306,"In both human and political terms, the cost of the victory was high: an estimated 10,000
+insurgents—many of them in their teens—died in the conflict, and the army was widely perceived
+to have used excessive force.",0.46328576541512073,213,36,Low
+307,"In order to win over an alienated population and to prevent a
+prolonged conflict, Bandaranaike offered amnesties in May and June 1971, and only the top leaders
+were actually imprisoned.",0.41549832458950203,185,30,Low
+308,"Wijeweera, who was already in detention at the time of the uprising, was
+given a twenty-year sentence and the JVP was proscribed.",0.503629502616297,129,22,Medium
+309,"Under the six years of emergency rule that followed the uprising, the JVP remained dormant.",0.4225381586139609,91,15,Low
+310,"After
+the victory of the United National Party in the 1977 elections, however, the new government
+attempted to broaden its mandate with a period of political tolerance.",0.4307955050399363,168,27,Low
+311,"Wijeweera was freed, the
+ban was lifted, and the JVP entered the arena of legal political competition.",0.5648973959318914,102,17,Medium
+312,"As a candidate in the
+1982 presidential elections, Wijeweera finished fourth, with more than 250,000 votes (as
+compared with Jayewardene's 3.2 million).",0.43426018120894166,152,22,Low
+313,"During this period, and especially as the Tamil conflict
+to the north became more intense, there was a marked shift in the ideology and goals of the JVP.",0.3738806745075632,153,28,Low
+314,"Initially Marxist in orientation, and claiming to represent the oppressed of both the Tamil and
+Sinhalese communities, the group emerged increasingly as a Sinhalese nationalist organization
+opposing any compromise with the Tamil insurgency.",0.4749668844849661,240,33,Low
+315,"This new orientation became explicit in the
+anti-Tamil riots of July 1983.",0.5391210064375612,74,12,Medium
+316,"Because of its role in inciting violence, the JVP was once again
+banned and its leadership went underground.",0.49749186541686014,108,18,Low
+317,"The group's activities intensified in the second half of 1987 in the wake of the Indo-Sri Lankan
+Accord.",0.49852720954148516,104,18,Low
+318,"The prospect of Tamil autonomy in the north together with the presence of Indian troops
+stirred up a wave of Sinhalese nationalism and a sudden growth of antigovernment violence.",0.5519412043452616,178,29,Medium
+319,"During 1987 a new group emerged that was an offshoot of the JVP—the Patriotic Liberation
+Organization (Deshapremi Janatha Viyaparaya—DJV).",0.4123823825987127,138,19,Low
+320,"The DJV claimed responsibility for the
+August 1987 assassination attempts against the president and prime minister.",0.5043051487312264,115,16,Medium
+321,"In addition, the
+group launched a campaign of intimidation against the ruling party, killing more than seventy
+members of Parliament between July and November.",0.33697736654038934,159,24,Low
+322,Along with the group's renewed violence came a renewed fear of infiltration of the armed forces.,0.5195283233191734,96,16,Medium
+323,"Following the successful raid of the Pallekelle army camp in May 1987, the government conducted
+an investigation that resulted in the discharge of thirty-seven soldiers suspected of having links
+with the JVP.",0.42076391550048575,208,32,Low
+324,"In order to prevent a repetition of the 1971 uprising, the government considered
+lifting the ban on the JVP in early 1988 and permitting the group to participate again in the
+political arena.",0.2636745597468198,191,33,Low
+325,"With Wijeweera still underground, however, the JVP had no clear leadership at the
+time, and it was uncertain whether it had the cohesion to mount any coordinated offensive, either
+military or political, against the government.",0.3388061125468928,226,35,Low
+326,"Republic
+The Democratic Socialist republic of Sri Lanka was established on 22 May 1972.",0.6761139753535177,87,14,Medium
+327,"By 1977, the voters
+were tired of Bandaranaike's socialist policies and elections returned the UNP to power under
+Junius Jayewardene, on a manifesto pledging a market economy and ""a free ration of 8 seers
+(kilograms) of cereals"".",0.3920027283072951,229,37,Low
+328,"The SLFP and the left-wing parties were virtually wiped out in Parliament,
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 17/34
+although they garnered 40% of the popular vote, leaving the Tamil United Liberation Front led by
+Appapillai Amirthalingam as the official opposition.",0.5027277274771011,281,36,Medium
+329,"This created a dangerous ethnic division in Sri
+Lankan politics.",0.6125396714118622,64,10,Medium
+330,"After coming to power, Jayewardene directed the rewriting of the constitution.",0.5261774654257155,78,11,Medium
+331,"The document that
+was produced, the new Constitution of 1978, drastically altered the nature of governance in Sri
+Lanka.",0.5598090184893422,120,19,Medium
+332,"It replaced the previous Westminster style, parliamentary government with a new
+presidential system modeled after France, with a powerful chief executive.",0.5376804222340177,154,21,Medium
+333,"The president was to be
+elected by direct suffrage for a six-year term and was empowered to appoint, with parliamentary
+approval, the prime minister and to preside over cabinet meetings.",0.32612296253268724,186,30,Low
+334,"Jayewardene became the first
+president under the new Constitution and assumed direct control of the government machinery
+and party.[85]",0.5051748757476358,135,19,Medium
+335,The new regime ushered in an era that did not augur well for the SLFP.,0.5488068135995787,70,15,Medium
+336,"Jayewardene's UNP
+government accused former prime minister Bandaranaike of abusing her power while in office
+from 1970 to 1977.",0.49998044431981287,127,19,Low
+337,"In October 1980, Bandaranaike's privilege to engage in politics was removed for
+a period of seven years, and the SLFP was forced to seek a new leader.",0.40152291836109694,150,27,Low
+338,"After a long and divisive
+battle, the party chose her son, Anura.",0.4824543380138703,65,12,Low
+339,"Anura Bandaranaike was soon thrust into the role of the
+keeper of his father's legacy, but he inherited a political party torn apart by factionalism and
+reduced to a minimal role in the Parliament.",0.44701638829252555,197,34,Low
+340,The 1978 Constitution included substantial concessions to Tamil sensitivities.,0.6017351317531009,78,9,Medium
+341,"Although TULF did
+not participate in framing the Constitution, it continued to sit in Parliament in the hope of
+negotiating a settlement to the Tamil problem.",0.4207613853855289,158,26,Low
+342,"TULF also agreed to Jayewardene's proposal of an
+all-party conference to resolve the island's ethnic problems.",0.3197938799681838,110,16,Low
+343,"Jayewardene's UNP offered other
+concessions in a bid to secure peace.",0.48054547170040063,69,11,Low
+344,"Sinhala remained the official language and the language of
+administration throughout Sri Lanka, but Tamil was given a new ""national language"" status.",0.5565886038351272,149,22,Medium
+345,"Tamil
+was to be used in a number of administrative and educational circumstances.",0.4952716895422442,81,13,Low
+346,"Jayewardene also
+eliminated a major Tamil grievance by abrogating the ""standardization"" policy of the United Front
+government, which had made university admission criteria for Tamils more difficult.",0.40483504968249695,198,27,Low
+347,"In addition,
+he offered many top-level positions, including that of minister of justice, to Tamil civil servants.",0.46519610762898184,113,17,Low
+348,"While TULF, in conjunction with the UNP, pressed for the all-party conference, the Tamil Tigers
+escalated their terrorist attacks, which provoked Sinhalese backlash against Tamils and generally
+precluded any successful accommodation.",0.25444143231916133,233,31,Low
+349,"In reaction to the assassination of a Jaffna police
+inspector, the Jayewardene government declared an emergency and dispatched troops, who were
+given an unrealistic six months to eradicate the terrorist threat.",0.37221617513034044,210,31,Low
+350,The government passed the Prevention of Terrorism (Temporary Provisions) Act in 1979.,0.438637701770079,85,12,Low
+351,"The act
+was enacted as a temporary measure, but it later became permanent legislation.",0.4813575331800857,86,14,Low
+352,"Commission of Jurists, Amnesty International, and other human rights organizations condemned
+the act as being incompatible with democratic traditions.",0.4884730598103363,150,19,Low
+353,"Despite the act, the number of terrorist
+acts",0.6561789887657625,45,8,Medium
+354,"Guerrillas began to hit targets of high symbolic value such as post offices and police
+outposts, provoking government counterattacks.",0.39584512955506346,133,19,Low
+355,"As an increasing number of civilians were caught
+in the fighting, Tamil support widened for the ""boys"", as the guerrillas began to be called.",0.4246477473806721,141,24,Low
+356,"Other
+large, well-armed groups began to compete with LTTE.",0.5862225752669666,58,9,Medium
+357,"The better-known included the People's
+Liberation Organization of Tamil Eelam, Tamil Eelam Liberation Army, and the Tamil Eelam
+Liberation Organization.",0.5573145359848235,152,20,Medium
+358,"Each of these groups had forces measured in the hundreds if not
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 18/34
+thousands.",0.5633001554439376,131,15,Medium
+359,"The government claimed that many of the terrorists were operating from training
+camps in India's Tamil Nadu State.",0.4878188142510833,114,18,Low
+360,The Indian government repeatedly denied this claim.,0.5616943758180046,51,7,Medium
+361,"With the
+level of violence mounting, the possibility of negotiation became increasingly distant.",0.5432075637786634,96,13,Medium
+362,"In July 1983, communal riots took place due to the ambush and killing of 13 Sri Lankan Army
+soldiers by the Tamil Tigers using the voters list, which contained the exact addresses of Tamils.",0.4987441668990331,190,34,Low
+363,"The Tamil community faced a backlash from Sinhalese rioters including the destruction of shops,
+homes, savage beatings and the burning of Jaffna library.[98]",0.49926631937324834,157,23,Low
+364,"A few Sinhalese kept Tamil
+neighbours in their homes to protect them from the rioters.",0.4203157688887577,86,15,Low
+365,"During these riots the government did
+nothing to control the mob.",0.48147096666731676,65,11,Low
+366,"Conservative government estimates put the death toll at 400,[99] while
+the real death toll is believed to be around 3000.[100]",0.48832431013516614,126,20,Low
+367,"Also around 18,000 Tamil homes and
+another 5,000 homes were destroyed, with 150,000 leaving the country resulting in a Tamil
+diaspora in Canada, the UK, Australia and other western countries.",0.3768007434321115,191,30,Low
+368,"In elections held on 17 November 2005 Mahinda Rajapakse was elected president after defeating
+Ranil Wickremasinghe by a mere 180,000 votes.",0.5358091913805308,139,21,Medium
+369,"He appointed Wickremanayake as Prime Minister
+and Mangala Samaraweera as Foreign Minister.",0.5395396350414596,90,12,Medium
+370,"Negotiations with the LTTE stalled and a low-
+intensity conflict began.",0.5200646022685643,71,11,Medium
+371,"The violence dropped off after talks in February but escalated again in
+April and the conflict continued until the military defeat of the LTTE in May 2009.",0.4221156294161707,155,27,Low
+372,The Sri Lanka government declared total victory on 18 May 2009.,0.6457325657948488,63,11,Medium
+373,"On 19 May 2009, the Sri Lankan
+military led by General Sarath Fonseka, effectively concluded its 26-year operation against the
+LTTE, its military forces recaptured all remaining LTTE controlled territories in the Northern
+Province including Killinochchi (2 January), the Elephant Pass (9 January) and ultimately the
+entire district of Mullaitivu.",0.5310401355298245,346,50,Medium
+374,"On 22 May 2009, Sri Lankan Defence Secretary Gotabhaya Rajapaksa confirmed that 6,261
+personnel of the Sri Lankan Armed Forces had died and 29,551 were wounded during the Eelam
+War IV since July 2006.",0.4157432186330316,200,34,Low
+375,"Brigadier Udaya Nanayakkara added that approximately 22,000 LTTE
+fighters had died during this time.",0.4204392174143596,100,14,Low
+376,The war caused the death of 80 000-100 000 civilians.[101],0.5625858196544601,58,10,Medium
+377,"There are allegations that war crimes were committed by the Sri Lankan military and the rebel
+Liberation Tigers of Tamil Eelam (Tamil Tigers) during the Sri Lankan Civil War, particularly
+during the final months of the Eelam War IV phase in 2009.",0.5659115503437531,246,42,Medium
+378,"The alleged war crimes include
+attacks on civilians and civilian buildings by both sides; executions of combatants and prisoners by
+both sides; enforced disappearances by the Sri Lankan military and paramilitary groups backed by
+them; acute shortages of food, medicine, and clean water for civilians trapped in the war zone; and
+child recruitment by the Tamil Tigers.[102][103]",0.431649524259322,377,57,Low
+379,"Several International bodies including UNROW Human Rights Impact Litigation Clinic, Human
+Rights Watch and Permanent People's Tribunal have raised allegations on the Sri Lankan
+Government for genocide against Tamils.",0.5155648982393035,216,29,Medium
+380,"On 10 December 2013, Permanent People's Tribunal
+unanimously ruled Sri Lanka guilty of the crime of genocide against the Tamil
+people.[104][105][106][107][108][109][110]
+https://en.wikipedia.org/wiki/History_of_Sri_Lanka 19/34
+Post-conflict period",0.7162213576491437,247,25,High
+381,Presidential elections were completed in January 2010.,0.5530369549644809,54,7,Medium
+382,"Mahinda Rajapaksa won the elections with
+59% of the votes, defeating General Sarath Fonseka who was the united opposition candidate.",0.49144552319878215,132,20,Low
+383,Fonseka was subsequently arrested and convicted by court martial.,0.5538103267696177,65,9,Medium
+384,"In January 2015 presidential elections Mahinda Rajapaksa was defeated by the common candidate
+of opposition, Maithripala Sirisena, and Rajapaksa's attempted return was thwarted in the
+parliamentary election the same year by Ranil Wickremesinghe [111][112]",0.4769200278101802,255,34,Low
+385,"This resulted in a unity
+government between the UNP and SLFP[113]
+Easter Sunday Attacks",0.49509078632283104,87,14,Low
+386,"On 21 April 2019, Easter Sunday, three churches in Sri Lanka and three luxury hotels in the
+commercial capital, Colombo, were targeted in a series of coordinated Islamic terrorist suicide
+bombings.",0.44029587585990965,197,31,Low
+387,"A total of 267 people were killed,[114][115] including at least 45 foreign nationals,[116]
+three police officers, and eight bombers, and at least 500 were injured.[117][118][119][120][121]",0.44466116753208895,188,25,Low
+388,"All
+eight of the suicide bombers in the attacks were Sri Lankan citizens associated with National
+Thowheeth Jama'ath, a local militant Islamist group with suspected foreign ties, previously known
+for attacks against Buddhists and Sufis.[122][123]
+Rajapaksa brothers in power
+Sri Lankan President, Maithripala Sirisena, decided not to seek re-election in 2019.[124]",0.5146697646518693,364,51,Medium
+389,"In
+November 2019 presidential election",0.673873347716334,38,5,Medium
+390,"former wartime defence chief Gotabaya Rajapaksa was
+elected as the new President of Sri Lanka.",0.6002344573193327,94,15,Medium
+391,"He was the candidate for the SLPP, the Sinhalese-
+Buddhist nationalist party, and brother of former president Mahinda Rajapaksa.[125]",0.5946014726323263,133,19,Medium
+392,"In August
+2020 parliamentary elections the party, led by the Rajapaksa brothers, got a landslide victory.",0.3885873893799479,105,16,Low
+393,"Mahinda Rajapaksa, former Sri Lankan president and brother of current president, became the
+new Prime Minister of Sri Lanka.[126]
+Since 2010, Sri Lanka has witnessed a sharp rise in foreign debt[127]",0.5112964888856794,199,31,Medium
+394,"The onset of the COVID-19
+pandemic-induced global recession",0.45448602559527546,59,8,Low
+395,"accelerated the crisis and by 2021, the foreign debt rose to
+101% of the nation's GDP,[128] causing an economic crisis.",0.417213953373144,119,20,Low
+396,"In March 2022, spontaneous and
+organized protests by both political parties and non-partisan groups over the government's
+mishandling of the economy were reported from several areas.",0.38013448615210105,182,26,Low
+397,"On 31 March, a large group
+gathered around the residence of Gotabaya Rajapaksa to protest against the power cuts that had
+reached over 12-hours a day.[129][130]",0.4505702510137591,160,26,Low
+398,"The protest was initially spontaneous peaceful protest by
+citizens until the police attacked the protestors with tear gas and water cannons and the protestors
+burned down a bus carrying riot control troops.",0.4095090153794092,206,32,Low
+399,"The government declared a curfew in
+Colombo.[131][132]
+On 9 July 2022 after many months of protests, the President's residence was stormed by
+protesters.",0.4121270518309862,153,23,Low
+400,The President escaped and then fled the country on a military jet to the Maldives.,0.5740627373629982,82,15,Medium
+401,"His
+departure followed months of mass protests over soaring prices and a lack of food and fuel.[133]
+The country's foreign currency reserves have dipped low and the country has missed debt interest
+payments.",0.48499668185965555,207,33,Low
+402,"President Gotabaya Rajapaksa appointed Prime Minister Ranil Wickremesinghe as
+acting president, who declared a state of emergency in western providences.",0.48036224920894377,153,20,Low
+403,"Thousands of Sri
+Lankan protesters streamed the streets of the capital, Colombo.[134]",0.529185139580644,85,12,Medium

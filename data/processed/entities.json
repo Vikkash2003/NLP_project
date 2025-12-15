@@ -1,0 +1,3613 @@
+{
+  "PERSON": [
+    {
+      "text": "Vijaya",
+      "start": 823,
+      "end": 829
+    },
+    {
+      "text": "Mahinda",
+      "start": 1172,
+      "end": 1179
+    },
+    {
+      "text": "Ashoka.[6",
+      "start": 1203,
+      "end": 1212
+    },
+    {
+      "text": "Rajaraja I",
+      "start": 1958,
+      "end": 1968
+    },
+    {
+      "text": "Kitti",
+      "start": 2351,
+      "end": 2356
+    },
+    {
+      "text": "Vijayabahu I",
+      "start": 2364,
+      "end": 2376
+    },
+    {
+      "text": "Anuradhapura",
+      "start": 9733,
+      "end": 9745
+    },
+    {
+      "text": "Cameron",
+      "start": 10211,
+      "end": 10218
+    },
+    {
+      "text": "Donoughmore",
+      "start": 10269,
+      "end": 10280
+    },
+    {
+      "text": "Faxian",
+      "start": 10860,
+      "end": 10866
+    },
+    {
+      "text": "Vishwakarma\n",
+      "start": 11401,
+      "end": 11413
+    },
+    {
+      "text": "Kubera",
+      "start": 11417,
+      "end": 11423
+    },
+    {
+      "text": "Ravana",
+      "start": 11516,
+      "end": 11522
+    },
+    {
+      "text": "Dandu",
+      "start": 11587,
+      "end": 11592
+    },
+    {
+      "text": "James Emerson Tennent",
+      "start": 11869,
+      "end": 11890
+    },
+    {
+      "text": "Solomon",
+      "start": 12012,
+      "end": 12019
+    },
+    {
+      "text": "Chulavamsa",
+      "start": 13994,
+      "end": 14004
+    },
+    {
+      "text": "Mahanama",
+      "start": 14274,
+      "end": 14282
+    },
+    {
+      "text": "Ashoka",
+      "start": 14433,
+      "end": 14439
+    },
+    {
+      "text": "Mahavamsa",
+      "start": 14482,
+      "end": 14491
+    },
+    {
+      "text": "Asoka",
+      "start": 14523,
+      "end": 14528
+    },
+    {
+      "text": "H. W. Codrington",
+      "start": 14798,
+      "end": 14814
+    },
+    {
+      "text": "The Conqueror'",
+      "start": 14872,
+      "end": 14886
+    },
+    {
+      "text": "Sinhabahu",
+      "start": 15035,
+      "end": 15044
+    },
+    {
+      "text": "Sinhasivali",
+      "start": 15089,
+      "end": 15100
+    },
+    {
+      "text": "Buddha",
+      "start": 15274,
+      "end": 15280
+    },
+    {
+      "text": "Geiger",
+      "start": 15286,
+      "end": 15292
+    },
+    {
+      "text": "Kuveni",
+      "start": 15342,
+      "end": 15348
+    },
+    {
+      "text": "Ptolemy",
+      "start": 15672,
+      "end": 15679
+    },
+    {
+      "text": "Devanampiya Tissa",
+      "start": 17094,
+      "end": 17111
+    },
+    {
+      "text": "Buddhism",
+      "start": 17246,
+      "end": 17254
+    },
+    {
+      "text": "Sangamitta",
+      "start": 17297,
+      "end": 17307
+    },
+    {
+      "text": "Mayurgrām",
+      "start": 17654,
+      "end": 17663
+    },
+    {
+      "text": "Ellalan",
+      "start": 17860,
+      "end": 17867
+    },
+    {
+      "text": "Asela",
+      "start": 17976,
+      "end": 17981
+    },
+    {
+      "text": "Kelani Tissa",
+      "start": 18005,
+      "end": 18017
+    },
+    {
+      "text": "Kavan Tissa",
+      "start": 18070,
+      "end": 18081
+    },
+    {
+      "text": "Dutugemunu",
+      "start": 18219,
+      "end": 18229
+    },
+    {
+      "text": "Elara",
+      "start": 18340,
+      "end": 18345
+    },
+    {
+      "text": "Pulahatta",
+      "start": 18537,
+      "end": 18546
+    },
+    {
+      "text": "Pulahatha",
+      "start": 18551,
+      "end": 18560
+    },
+    {
+      "text": "Bahiya",
+      "start": 18612,
+      "end": 18618
+    },
+    {
+      "text": "Panaya Mara",
+      "start": 18646,
+      "end": 18657
+    },
+    {
+      "text": "Pilaya Mara",
+      "start": 18677,
+      "end": 18688
+    },
+    {
+      "text": "Dathika",
+      "start": 18702,
+      "end": 18709
+    },
+    {
+      "text": "Mara",
+      "start": 18721,
+      "end": 18725
+    },
+    {
+      "text": "Valagamba I",
+      "start": 18741,
+      "end": 18752
+    },
+    {
+      "text": "Chora Naga",
+      "start": 18937,
+      "end": 18947
+    },
+    {
+      "text": "Anula",
+      "start": 19002,
+      "end": 19007
+    },
+    {
+      "text": "Kuda Tissa",
+      "start": 19082,
+      "end": 19092
+    },
+    {
+      "text": "Kuttakanna Tissa",
+      "start": 19187,
+      "end": 19203
+    },
+    {
+      "text": "Vasabha",
+      "start": 19205,
+      "end": 19212
+    },
+    {
+      "text": "Gajabahu I",
+      "start": 19344,
+      "end": 19354
+    },
+    {
+      "text": "Pilli Valai",
+      "start": 19635,
+      "end": 19646
+    },
+    {
+      "text": "Pilivalai",
+      "start": 19648,
+      "end": 19657
+    },
+    {
+      "text": "Killivalavan",
+      "start": 19678,
+      "end": 19690
+    },
+    {
+      "text": "Tondai",
+      "start": 19853,
+      "end": 19859
+    },
+    {
+      "text": "Pallava",
+      "start": 19889,
+      "end": 19896
+    },
+    {
+      "text": "Bahur",
+      "start": 20022,
+      "end": 20027
+    },
+    {
+      "text": "Ashvatthama",
+      "start": 20054,
+      "end": 20065
+    },
+    {
+      "text": "Saint Thomas the Apostle",
+      "start": 20351,
+      "end": 20375
+    },
+    {
+      "text": "Mahasena",
+      "start": 20563,
+      "end": 20571
+    },
+    {
+      "text": "Pandu",
+      "start": 20716,
+      "end": 20721
+    },
+    {
+      "text": "Pithya",
+      "start": 20780,
+      "end": 20786
+    },
+    {
+      "text": "Dhatusena",
+      "start": 20795,
+      "end": 20804
+    },
+    {
+      "text": "Kalaweva",
+      "start": 20816,
+      "end": 20824
+    },
+    {
+      "text": "Kashyapa",
+      "start": 20838,
+      "end": 20846
+    },
+    {
+      "text": "Chola",
+      "start": 21062,
+      "end": 21067
+    },
+    {
+      "text": "Rajendra Chola.[73][74][75][76",
+      "start": 21333,
+      "end": 21363
+    },
+    {
+      "text": "Lilavati",
+      "start": 21541,
+      "end": 21549
+    },
+    {
+      "text": "Decline\nSadayavarman Sundara Pandyan I",
+      "start": 21774,
+      "end": 21812
+    },
+    {
+      "text": "Chandrabanu",
+      "start": 21864,
+      "end": 21875
+    },
+    {
+      "text": "Shiziguo",
+      "start": 21968,
+      "end": 21976
+    },
+    {
+      "text": "Sadayavarman Sundara Pandyan I",
+      "start": 22004,
+      "end": 22034
+    },
+    {
+      "text": "Candrabhanu",
+      "start": 22042,
+      "end": 22053
+    },
+    {
+      "text": "Veera Pandyan I",
+      "start": 22327,
+      "end": 22342
+    },
+    {
+      "text": "Arya Cakravarti",
+      "start": 22455,
+      "end": 22470
+    },
+    {
+      "text": "Chandrabhanu",
+      "start": 22823,
+      "end": 22835
+    },
+    {
+      "text": "Kalinga Magha",
+      "start": 23225,
+      "end": 23238
+    },
+    {
+      "text": "Vijayabahu III",
+      "start": 23245,
+      "end": 23259
+    },
+    {
+      "text": "Parakramabahu the II",
+      "start": 23353,
+      "end": 23373
+    },
+    {
+      "text": "Parakramabahu II",
+      "start": 23584,
+      "end": 23600
+    },
+    {
+      "text": "Buwanekabahu I",
+      "start": 23775,
+      "end": 23789
+    },
+    {
+      "text": "Buwanekabahu",
+      "start": 23812,
+      "end": 23824
+    },
+    {
+      "text": "Buvanekabahu I",
+      "start": 23918,
+      "end": 23932
+    },
+    {
+      "text": "Buvenakabahu",
+      "start": 23978,
+      "end": 23990
+    },
+    {
+      "text": "Buwanekabahu IV",
+      "start": 24265,
+      "end": 24280
+    },
+    {
+      "text": "Sawulu Vijayabahu",
+      "start": 24310,
+      "end": 24327
+    },
+    {
+      "text": "Ibn Battuta",
+      "start": 24387,
+      "end": 24398
+    },
+    {
+      "text": "Parakramabahu VI",
+      "start": 24694,
+      "end": 24710
+    },
+    {
+      "text": "Alagakkonar",
+      "start": 24733,
+      "end": 24744
+    },
+    {
+      "text": "Pandara Vanniyan",
+      "start": 25031,
+      "end": 25047
+    },
+    {
+      "text": "Vanni",
+      "start": 25307,
+      "end": 25312
+    },
+    {
+      "text": "Lourenço de Almeida",
+      "start": 25486,
+      "end": 25505
+    },
+    {
+      "text": "Joris van Spilbergen",
+      "start": 26358,
+      "end": 26378
+    },
+    {
+      "text": "Rajasinghe II",
+      "start": 26462,
+      "end": 26475
+    },
+    {
+      "text": "Konappu Bandara",
+      "start": 27357,
+      "end": 27372
+    },
+    {
+      "text": "Vimaladharmasuriya",
+      "start": 27379,
+      "end": 27397
+    },
+    {
+      "text": "Vikrama",
+      "start": 27581,
+      "end": 27588
+    },
+    {
+      "text": "Rajasinha",
+      "start": 27589,
+      "end": 27598
+    },
+    {
+      "text": "K. M. de Silva",
+      "start": 30028,
+      "end": 30042
+    },
+    {
+      "text": "Jawaharlal",
+      "start": 30681,
+      "end": 30691
+    },
+    {
+      "text": "Nehru",
+      "start": 30692,
+      "end": 30697
+    },
+    {
+      "text": "Sarojini Naidu",
+      "start": 30699,
+      "end": 30713
+    },
+    {
+      "text": "D. S. Senanayake.[88",
+      "start": 31004,
+      "end": 31024
+    },
+    {
+      "text": "N.M. Perera",
+      "start": 31227,
+      "end": 31238
+    },
+    {
+      "text": "Philip\n",
+      "start": 31243,
+      "end": 31250
+    },
+    {
+      "text": "Gunawardena",
+      "start": 31250,
+      "end": 31261
+    },
+    {
+      "text": "Colvin R. De Silva",
+      "start": 31326,
+      "end": 31344
+    },
+    {
+      "text": "Leslie Goonewardene",
+      "start": 31346,
+      "end": 31365
+    },
+    {
+      "text": "Vivienne Goonewardene",
+      "start": 31367,
+      "end": 31388
+    },
+    {
+      "text": "Edmund Samarkody",
+      "start": 31390,
+      "end": 31406
+    },
+    {
+      "text": "Natesa Iyer",
+      "start": 31411,
+      "end": 31422
+    },
+    {
+      "text": "G. G. Ponnambalam",
+      "start": 32089,
+      "end": 32106
+    },
+    {
+      "text": "Ponnamblam",
+      "start": 32155,
+      "end": 32165
+    },
+    {
+      "text": "Ponnambalam",
+      "start": 32407,
+      "end": 32418
+    },
+    {
+      "text": "Senanayake",
+      "start": 33261,
+      "end": 33271
+    },
+    {
+      "text": "Jayatilleke",
+      "start": 33279,
+      "end": 33290
+    },
+    {
+      "text": "Oliver Gunatilleke",
+      "start": 33292,
+      "end": 33310
+    },
+    {
+      "text": "Louis Mountbatten",
+      "start": 33673,
+      "end": 33690
+    },
+    {
+      "text": "Oliver Goonatilleke",
+      "start": 34034,
+      "end": 34053
+    },
+    {
+      "text": "Robert Gunawardena",
+      "start": 34923,
+      "end": 34941
+    },
+    {
+      "text": "Louis",
+      "start": 35190,
+      "end": 35195
+    },
+    {
+      "text": "Mountbatten",
+      "start": 35196,
+      "end": 35207
+    },
+    {
+      "text": "Oliver Goonatilleka",
+      "start": 35267,
+      "end": 35286
+    },
+    {
+      "text": "Junius Richard Jayawardene",
+      "start": 36236,
+      "end": 36262
+    },
+    {
+      "text": "Dudley\n",
+      "start": 36267,
+      "end": 36274
+    },
+    {
+      "text": "Don Stephen Senanayake",
+      "start": 36777,
+      "end": 36799
+    },
+    {
+      "text": "Soulbury",
+      "start": 37110,
+      "end": 37118
+    },
+    {
+      "text": "Solomon Bandaranaike",
+      "start": 37331,
+      "end": 37351
+    },
+    {
+      "text": "G.G. Ponnambalam",
+      "start": 37378,
+      "end": 37394
+    },
+    {
+      "text": "Bandaranaike",
+      "start": 37497,
+      "end": 37509
+    },
+    {
+      "text": "S. J. V. Chelvanaykam",
+      "start": 37756,
+      "end": 37777
+    },
+    {
+      "text": "Dudley Senanayake",
+      "start": 38644,
+      "end": 38661
+    },
+    {
+      "text": "John Kotelawala",
+      "start": 38819,
+      "end": 38834
+    },
+    {
+      "text": "Kotelawala",
+      "start": 38891,
+      "end": 38901
+    },
+    {
+      "text": "D. S. Senanayake.[96",
+      "start": 38980,
+      "end": 39000
+    },
+    {
+      "text": "D. S. Senanayake",
+      "start": 39062,
+      "end": 39078
+    },
+    {
+      "text": "Rohana Wijeweera",
+      "start": 40778,
+      "end": 40794
+    },
+    {
+      "text": "Wijeweera",
+      "start": 42462,
+      "end": 42471
+    },
+    {
+      "text": "Sirimavo R. D. Bandaranaike",
+      "start": 42601,
+      "end": 42628
+    },
+    {
+      "text": "Jayewardene",
+      "start": 46478,
+      "end": 46489
+    },
+    {
+      "text": "Junius Jayewardene",
+      "start": 48711,
+      "end": 48729
+    },
+    {
+      "text": "Appapillai Amirthalingam",
+      "start": 49056,
+      "end": 49080
+    },
+    {
+      "text": "Anura",
+      "start": 50261,
+      "end": 50266
+    },
+    {
+      "text": "Anura Bandaranaike",
+      "start": 50268,
+      "end": 50286
+    },
+    {
+      "text": "Mahinda Rajapakse",
+      "start": 54035,
+      "end": 54052
+    },
+    {
+      "text": "Ranil Wickremasinghe",
+      "start": 54091,
+      "end": 54111
+    },
+    {
+      "text": "Wickremanayake",
+      "start": 54150,
+      "end": 54164
+    },
+    {
+      "text": "Mangala Samaraweera",
+      "start": 54187,
+      "end": 54206
+    },
+    {
+      "text": "Sarath Fonseka",
+      "start": 54575,
+      "end": 54589
+    },
+    {
+      "text": "Gotabhaya Rajapaksa",
+      "start": 54912,
+      "end": 54931
+    },
+    {
+      "text": "Udaya Nanayakkara",
+      "start": 55078,
+      "end": 55095
+    },
+    {
+      "text": "Mahinda Rajapaksa",
+      "start": 56373,
+      "end": 56390
+    },
+    {
+      "text": "Fonseka",
+      "start": 56506,
+      "end": 56513
+    },
+    {
+      "text": "Maithripala Sirisena",
+      "start": 56681,
+      "end": 56701
+    },
+    {
+      "text": "Rajapaksa",
+      "start": 56707,
+      "end": 56716
+    },
+    {
+      "text": "Ranil Wickremesinghe",
+      "start": 56796,
+      "end": 56816
+    },
+    {
+      "text": "Gotabaya Rajapaksa",
+      "start": 57736,
+      "end": 57754
+    },
+    {
+      "text": "Mahinda Rajapaksa.[125",
+      "start": 57912,
+      "end": 57934
+    }
+  ],
+  "DATE": [
+    {
+      "text": "125,000 years",
+      "start": 175,
+      "end": 188
+    },
+    {
+      "text": "about 35,000\nyears",
+      "start": 305,
+      "end": 323
+    },
+    {
+      "text": "the 6th century BC",
+      "start": 399,
+      "end": 417
+    },
+    {
+      "text": "543 BC",
+      "start": 789,
+      "end": 795
+    },
+    {
+      "text": "the Anuradhapura period",
+      "start": 1083,
+      "end": 1106
+    },
+    {
+      "text": "the 3rd century BCE",
+      "start": 1149,
+      "end": 1168
+    },
+    {
+      "text": "the third century BC",
+      "start": 1349,
+      "end": 1369
+    },
+    {
+      "text": "about the\nfifth century AD onwards",
+      "start": 1674,
+      "end": 1708
+    },
+    {
+      "text": "the 11th century",
+      "start": 1876,
+      "end": 1892
+    },
+    {
+      "text": "993 AD",
+      "start": 1978,
+      "end": 1984
+    },
+    {
+      "text": "1017",
+      "start": 2078,
+      "end": 2082
+    },
+    {
+      "text": "the Polonnaruwa period",
+      "start": 2176,
+      "end": 2198
+    },
+    {
+      "text": "1070",
+      "start": 2289,
+      "end": 2293
+    },
+    {
+      "text": "the 10th century",
+      "start": 2403,
+      "end": 2419
+    },
+    {
+      "text": "less than two centuries",
+      "start": 2724,
+      "end": 2747
+    },
+    {
+      "text": "1215",
+      "start": 2837,
+      "end": 2841
+    },
+    {
+      "text": "the Transitional period",
+      "start": 3134,
+      "end": 3157
+    },
+    {
+      "text": "1597",
+      "start": 3898,
+      "end": 3902
+    },
+    {
+      "text": "the start of the century",
+      "start": 3951,
+      "end": 3975
+    },
+    {
+      "text": "the\nKandyan period",
+      "start": 4101,
+      "end": 4119
+    },
+    {
+      "text": "1815",
+      "start": 4497,
+      "end": 4501
+    },
+    {
+      "text": "1818",
+      "start": 4606,
+      "end": 4610
+    },
+    {
+      "text": "1848",
+      "start": 4619,
+      "end": 4623
+    },
+    {
+      "text": "1948",
+      "start": 4701,
+      "end": 4705
+    },
+    {
+      "text": "1972",
+      "start": 4746,
+      "end": 4750
+    },
+    {
+      "text": "1978",
+      "start": 4813,
+      "end": 4817
+    },
+    {
+      "text": "the 1970s",
+      "start": 4898,
+      "end": 4907
+    },
+    {
+      "text": "80s",
+      "start": 4912,
+      "end": 4915
+    },
+    {
+      "text": "1971",
+      "start": 4961,
+      "end": 4965
+    },
+    {
+      "text": "25 years",
+      "start": 5007,
+      "end": 5015
+    },
+    {
+      "text": "up to 1480 AD",
+      "start": 5708,
+      "end": 5721
+    },
+    {
+      "text": "2004",
+      "start": 7142,
+      "end": 7146
+    },
+    {
+      "text": "1980s",
+      "start": 9083,
+      "end": 9088
+    },
+    {
+      "text": "1920",
+      "start": 9257,
+      "end": 9261
+    },
+    {
+      "text": "1833",
+      "start": 10175,
+      "end": 10179
+    },
+    {
+      "text": "1927",
+      "start": 10240,
+      "end": 10244
+    },
+    {
+      "text": "24",
+      "start": 10328,
+      "end": 10330
+    },
+    {
+      "text": "77",
+      "start": 10374,
+      "end": 10376
+    },
+    {
+      "text": "Pre Iron Age",
+      "start": 10547,
+      "end": 10559
+    },
+    {
+      "text": "Pre ~1000 BC",
+      "start": 10561,
+      "end": 10573
+    },
+    {
+      "text": "500,000\nyears.[1",
+      "start": 10661,
+      "end": 10677
+    },
+    {
+      "text": "the Palaeolithic, Mesolithic and early Iron Ages",
+      "start": 10693,
+      "end": 10741
+    },
+    {
+      "text": "Paleolithic",
+      "start": 10753,
+      "end": 10764
+    },
+    {
+      "text": "37,000 BP",
+      "start": 10889,
+      "end": 10898
+    },
+    {
+      "text": "28,500 BP",
+      "start": 10915,
+      "end": 10924
+    },
+    {
+      "text": "12,000 BP",
+      "start": 10940,
+      "end": 10949
+    },
+    {
+      "text": "19th-century",
+      "start": 11840,
+      "end": 11852
+    },
+    {
+      "text": "Iron Age (~1000 BC–543 BC",
+      "start": 12080,
+      "end": 12105
+    },
+    {
+      "text": "Early Iron Age",
+      "start": 12125,
+      "end": 12139
+    },
+    {
+      "text": "c. 1000–800 BCE",
+      "start": 12319,
+      "end": 12334
+    },
+    {
+      "text": "the\nIron Age",
+      "start": 12571,
+      "end": 12583
+    },
+    {
+      "text": "before\n900 BCE",
+      "start": 12665,
+      "end": 12679
+    },
+    {
+      "text": "900 BCE",
+      "start": 12721,
+      "end": 12728
+    },
+    {
+      "text": "700 BCE",
+      "start": 12737,
+      "end": 12744
+    },
+    {
+      "text": "Pre-Anuradhapura period",
+      "start": 13868,
+      "end": 13891
+    },
+    {
+      "text": "about the 6th century",
+      "start": 14194,
+      "end": 14215
+    },
+    {
+      "text": "around 400 CE",
+      "start": 14248,
+      "end": 14261
+    },
+    {
+      "text": "218 years",
+      "start": 14543,
+      "end": 14552
+    },
+    {
+      "text": "the same day",
+      "start": 15241,
+      "end": 15253
+    },
+    {
+      "text": "Anuradhapura period (377 BCE–1017)",
+      "start": 16648,
+      "end": 16682
+    },
+    {
+      "text": "the early ages",
+      "start": 16686,
+      "end": 16700
+    },
+    {
+      "text": "around 247 BCE",
+      "start": 17281,
+      "end": 17295
+    },
+    {
+      "text": "1st\ncentury CE",
+      "start": 17844,
+      "end": 17858
+    },
+    {
+      "text": "25 years of age",
+      "start": 18284,
+      "end": 18299
+    },
+    {
+      "text": "64\nyears",
+      "start": 18352,
+      "end": 18360
+    },
+    {
+      "text": "88 BCE",
+      "start": 18713,
+      "end": 18719
+    },
+    {
+      "text": "(48–44 BCE",
+      "start": 19038,
+      "end": 19048
+    },
+    {
+      "text": "(67–111 CE",
+      "start": 19213,
+      "end": 19223
+    },
+    {
+      "text": "Sangam Period",
+      "start": 19479,
+      "end": 19492
+    },
+    {
+      "text": "present day",
+      "start": 20166,
+      "end": 20177
+    },
+    {
+      "text": "the first century AD",
+      "start": 20324,
+      "end": 20344
+    },
+    {
+      "text": "455",
+      "start": 20790,
+      "end": 20793
+    },
+    {
+      "text": "4th-century",
+      "start": 20984,
+      "end": 20995
+    },
+    {
+      "text": "4th to 8th centuries",
+      "start": 21009,
+      "end": 21029
+    },
+    {
+      "text": "993",
+      "start": 21042,
+      "end": 21045
+    },
+    {
+      "text": "1055",
+      "start": 21491,
+      "end": 21495
+    },
+    {
+      "text": "1212",
+      "start": 21518,
+      "end": 21522
+    },
+    {
+      "text": "the 13th century",
+      "start": 21834,
+      "end": 21850
+    },
+    {
+      "text": "circa 650 CE",
+      "start": 22074,
+      "end": 22086
+    },
+    {
+      "text": "the Aryacakravarti dynasty",
+      "start": 22628,
+      "end": 22654
+    },
+    {
+      "text": "1247",
+      "start": 22723,
+      "end": 22727
+    },
+    {
+      "text": "1482",
+      "start": 23422,
+      "end": 23426
+    },
+    {
+      "text": "40 year",
+      "start": 23461,
+      "end": 23468
+    },
+    {
+      "text": "2 years",
+      "start": 23661,
+      "end": 23668
+    },
+    {
+      "text": "the\nyear",
+      "start": 23936,
+      "end": 23944
+    },
+    {
+      "text": "1284",
+      "start": 23994,
+      "end": 23998
+    },
+    {
+      "text": "the Gampola Kingdom",
+      "start": 24499,
+      "end": 24518
+    },
+    {
+      "text": "1802",
+      "start": 25157,
+      "end": 25161
+    },
+    {
+      "text": "1803",
+      "start": 25252,
+      "end": 25256
+    },
+    {
+      "text": "the Sixteenth Century",
+      "start": 25352,
+      "end": 25373
+    },
+    {
+      "text": "1505",
+      "start": 25517,
+      "end": 25521
+    },
+    {
+      "text": "1517",
+      "start": 25681,
+      "end": 25685
+    },
+    {
+      "text": "1592",
+      "start": 25750,
+      "end": 25754
+    },
+    {
+      "text": "the\n16th century.\n16th century",
+      "start": 25988,
+      "end": 26018
+    },
+    {
+      "text": "1602",
+      "start": 26389,
+      "end": 26393
+    },
+    {
+      "text": "1638",
+      "start": 26528,
+      "end": 26532
+    },
+    {
+      "text": "1656",
+      "start": 26869,
+      "end": 26873
+    },
+    {
+      "text": "1658",
+      "start": 26931,
+      "end": 26935
+    },
+    {
+      "text": "1660",
+      "start": 26940,
+      "end": 26944
+    },
+    {
+      "text": "Kandyan period (1594–1815)",
+      "start": 27292,
+      "end": 27318
+    },
+    {
+      "text": "1796",
+      "start": 27875,
+      "end": 27879
+    },
+    {
+      "text": "the mid-19th century",
+      "start": 28766,
+      "end": 28786
+    },
+    {
+      "text": "Late 19th-century",
+      "start": 29076,
+      "end": 29093
+    },
+    {
+      "text": "1909",
+      "start": 29487,
+      "end": 29491
+    },
+    {
+      "text": "1931",
+      "start": 29673,
+      "end": 29677
+    },
+    {
+      "text": "the 1880s",
+      "start": 30476,
+      "end": 30485
+    },
+    {
+      "text": "1944",
+      "start": 30944,
+      "end": 30948
+    },
+    {
+      "text": "1935",
+      "start": 31109,
+      "end": 31113
+    },
+    {
+      "text": "the\n",
+      "start": 31819,
+      "end": 31823
+    },
+    {
+      "text": "1950s",
+      "start": 31823,
+      "end": 31828
+    },
+    {
+      "text": "the 1930s",
+      "start": 32036,
+      "end": 32045
+    },
+    {
+      "text": "5 April 1942",
+      "start": 34416,
+      "end": 34428
+    },
+    {
+      "text": "1947",
+      "start": 37151,
+      "end": 37155
+    },
+    {
+      "text": "1948–present",
+      "start": 37841,
+      "end": 37853
+    },
+    {
+      "text": "4 February 1948",
+      "start": 37892,
+      "end": 37907
+    },
+    {
+      "text": "1949",
+      "start": 38165,
+      "end": 38169
+    },
+    {
+      "text": "1952",
+      "start": 38583,
+      "end": 38587
+    },
+    {
+      "text": "1953",
+      "start": 38700,
+      "end": 38704
+    },
+    {
+      "text": "1956",
+      "start": 39386,
+      "end": 39390
+    },
+    {
+      "text": "1958",
+      "start": 40010,
+      "end": 40014
+    },
+    {
+      "text": "April 1971",
+      "start": 40308,
+      "end": 40318
+    },
+    {
+      "text": "the late 1960s",
+      "start": 40760,
+      "end": 40774
+    },
+    {
+      "text": "1967",
+      "start": 41111,
+      "end": 41115
+    },
+    {
+      "text": "sixteen-to-twenty-five",
+      "start": 41250,
+      "end": 41272
+    },
+    {
+      "text": "Between 1967 and 1970",
+      "start": 41731,
+      "end": 41752
+    },
+    {
+      "text": "1970",
+      "start": 42542,
+      "end": 42546
+    },
+    {
+      "text": "July 1970",
+      "start": 43087,
+      "end": 43096
+    },
+    {
+      "text": "the next few months",
+      "start": 43140,
+      "end": 43159
+    },
+    {
+      "text": "5 April 1971",
+      "start": 44033,
+      "end": 44045
+    },
+    {
+      "text": "10 April",
+      "start": 44282,
+      "end": 44290
+    },
+    {
+      "text": "two weeks",
+      "start": 45373,
+      "end": 45382
+    },
+    {
+      "text": "teens",
+      "start": 45581,
+      "end": 45586
+    },
+    {
+      "text": "May and June 1971",
+      "start": 45789,
+      "end": 45806
+    },
+    {
+      "text": "twenty-year",
+      "start": 45940,
+      "end": 45951
+    },
+    {
+      "text": "the six years",
+      "start": 45995,
+      "end": 46008
+    },
+    {
+      "text": "1977",
+      "start": 46135,
+      "end": 46139
+    },
+    {
+      "text": "1982",
+      "start": 46375,
+      "end": 46379
+    },
+    {
+      "text": "July 1983",
+      "start": 46965,
+      "end": 46974
+    },
+    {
+      "text": "the second half of 1987",
+      "start": 47123,
+      "end": 47146
+    },
+    {
+      "text": "1987",
+      "start": 47376,
+      "end": 47380
+    },
+    {
+      "text": "August 1987",
+      "start": 47547,
+      "end": 47558
+    },
+    {
+      "text": "between July and November",
+      "start": 47757,
+      "end": 47782
+    },
+    {
+      "text": "May 1987",
+      "start": 47942,
+      "end": 47950
+    },
+    {
+      "text": "early 1988",
+      "start": 48201,
+      "end": 48211
+    },
+    {
+      "text": "22 May 1972",
+      "start": 48584,
+      "end": 48595
+    },
+    {
+      "text": "six-year",
+      "start": 49586,
+      "end": 49594
+    },
+    {
+      "text": "from 1970 to 1977",
+      "start": 50032,
+      "end": 50049
+    },
+    {
+      "text": "October 1980",
+      "start": 50054,
+      "end": 50066
+    },
+    {
+      "text": "an unrealistic",
+      "start": 51814,
+      "end": 51828
+    },
+    {
+      "text": "six months",
+      "start": 51829,
+      "end": 51839
+    },
+    {
+      "text": "1979",
+      "start": 51955,
+      "end": 51959
+    },
+    {
+      "text": "17 November 2005",
+      "start": 54018,
+      "end": 54034
+    },
+    {
+      "text": "February",
+      "start": 54340,
+      "end": 54348
+    },
+    {
+      "text": "April",
+      "start": 54372,
+      "end": 54377
+    },
+    {
+      "text": "May 2009",
+      "start": 54446,
+      "end": 54454
+    },
+    {
+      "text": "18 May 2009",
+      "start": 54507,
+      "end": 54518
+    },
+    {
+      "text": "19 May 2009",
+      "start": 54523,
+      "end": 54534
+    },
+    {
+      "text": "26-year",
+      "start": 54617,
+      "end": 54624
+    },
+    {
+      "text": "2 January",
+      "start": 54775,
+      "end": 54784
+    },
+    {
+      "text": "9 January",
+      "start": 54806,
+      "end": 54815
+    },
+    {
+      "text": "22 May 2009",
+      "start": 54870,
+      "end": 54881
+    },
+    {
+      "text": "July 2006",
+      "start": 55057,
+      "end": 55066
+    },
+    {
+      "text": "the final months",
+      "start": 55423,
+      "end": 55439
+    },
+    {
+      "text": "2009",
+      "start": 55469,
+      "end": 55473
+    },
+    {
+      "text": "10 December 2013",
+      "start": 56073,
+      "end": 56089
+    },
+    {
+      "text": "January 2010",
+      "start": 56359,
+      "end": 56371
+    },
+    {
+      "text": "January 2015",
+      "start": 56575,
+      "end": 56587
+    },
+    {
+      "text": "the same year",
+      "start": 56779,
+      "end": 56792
+    },
+    {
+      "text": "Easter Sunday",
+      "start": 56894,
+      "end": 56907
+    },
+    {
+      "text": "21 April 2019",
+      "start": 56919,
+      "end": 56932
+    },
+    {
+      "text": "November 2019",
+      "start": 57671,
+      "end": 57684
+    },
+    {
+      "text": "August\n",
+      "start": 57939,
+      "end": 57946
+    },
+    {
+      "text": "2020",
+      "start": 57946,
+      "end": 57950
+    },
+    {
+      "text": "2010",
+      "start": 58178,
+      "end": 58182
+    },
+    {
+      "text": "2021",
+      "start": 58332,
+      "end": 58336
+    },
+    {
+      "text": "March 2022",
+      "start": 58425,
+      "end": 58435
+    },
+    {
+      "text": "31 March",
+      "start": 58608,
+      "end": 58616
+    },
+    {
+      "text": "9 July 2022",
+      "start": 59031,
+      "end": 59042
+    },
+    {
+      "text": "many months",
+      "start": 59049,
+      "end": 59060
+    },
+    {
+      "text": "months",
+      "start": 59233,
+      "end": 59239
+    }
+  ],
+  "GPE": [
+    {
+      "text": "Sri Lanka",
+      "start": 11,
+      "end": 20
+    },
+    {
+      "text": "the Vanga Kingdom",
+      "start": 926,
+      "end": 943
+    },
+    {
+      "text": "the Sinhala Kingdom",
+      "start": 1008,
+      "end": 1027
+    },
+    {
+      "text": "the\nAnuradhapura Kingdom",
+      "start": 1395,
+      "end": 1419
+    },
+    {
+      "text": "India",
+      "start": 1433,
+      "end": 1438
+    },
+    {
+      "text": "the Anuradhapura Kingdom",
+      "start": 1530,
+      "end": 1554
+    },
+    {
+      "text": "the Chola Empire.[10",
+      "start": 2053,
+      "end": 2073
+    },
+    {
+      "text": "Sri Lanka.[11][12][13",
+      "start": 2214,
+      "end": 2235
+    },
+    {
+      "text": "Polonnaruwa).[14",
+      "start": 2380,
+      "end": 2396
+    },
+    {
+      "text": "Northern Sri Lanka",
+      "start": 2582,
+      "end": 2600
+    },
+    {
+      "text": "The Sinhalese Kingdom",
+      "start": 2668,
+      "end": 2689
+    },
+    {
+      "text": "Polonnaruwa",
+      "start": 2705,
+      "end": 2716
+    },
+    {
+      "text": "the Jaffna Kingdom",
+      "start": 3253,
+      "end": 3271
+    },
+    {
+      "text": "the Vijayabā Kollaya",
+      "start": 3382,
+      "end": 3402
+    },
+    {
+      "text": "Kotte",
+      "start": 3450,
+      "end": 3455
+    },
+    {
+      "text": "Kingdom of Sitawaka",
+      "start": 3828,
+      "end": 3847
+    },
+    {
+      "text": "the Jaffna Kingdom.[15",
+      "start": 3987,
+      "end": 4009
+    },
+    {
+      "text": "The Kingdom of Kandy",
+      "start": 4011,
+      "end": 4031
+    },
+    {
+      "text": "British Ceylon",
+      "start": 4516,
+      "end": 4530
+    },
+    {
+      "text": "a Dominion of the British Empire",
+      "start": 4709,
+      "end": 4741
+    },
+    {
+      "text": "Sri",
+      "start": 5497,
+      "end": 5500
+    },
+    {
+      "text": "Lanka",
+      "start": 5501,
+      "end": 5506
+    },
+    {
+      "text": "Pidurutalagala",
+      "start": 6036,
+      "end": 6050
+    },
+    {
+      "text": "Sri Lanka's",
+      "start": 6361,
+      "end": 6372
+    },
+    {
+      "text": "Talaimannar",
+      "start": 6556,
+      "end": 6567
+    },
+    {
+      "text": "Mannar",
+      "start": 6571,
+      "end": 6577
+    },
+    {
+      "text": "Ramanathapuram",
+      "start": 6809,
+      "end": 6823
+    },
+    {
+      "text": "Pahiyangala",
+      "start": 10808,
+      "end": 10819
+    },
+    {
+      "text": "Batadombalena",
+      "start": 10900,
+      "end": 10913
+    },
+    {
+      "text": "Belilena",
+      "start": 10930,
+      "end": 10938
+    },
+    {
+      "text": "Wariyapola",
+      "start": 11624,
+      "end": 11634
+    },
+    {
+      "text": "Galle",
+      "start": 11906,
+      "end": 11911
+    },
+    {
+      "text": "Anuradhapura",
+      "start": 12338,
+      "end": 12350
+    },
+    {
+      "text": "Aligala",
+      "start": 12355,
+      "end": 12362
+    },
+    {
+      "text": "Sigiriya.[57",
+      "start": 12858,
+      "end": 12870
+    },
+    {
+      "text": "Sinhala",
+      "start": 16062,
+      "end": 16069
+    },
+    {
+      "text": "Mahathitha",
+      "start": 16171,
+      "end": 16181
+    },
+    {
+      "text": "Mahathir",
+      "start": 16280,
+      "end": 16288
+    },
+    {
+      "text": "Jambukola",
+      "start": 17356,
+      "end": 17365
+    },
+    {
+      "text": "Kankesanthurai",
+      "start": 17375,
+      "end": 17389
+    },
+    {
+      "text": "Pandyan Kingdom",
+      "start": 17676,
+      "end": 17691
+    },
+    {
+      "text": "Sinhala.[67",
+      "start": 17769,
+      "end": 17780
+    },
+    {
+      "text": "Pandyas",
+      "start": 17824,
+      "end": 17831
+    },
+    {
+      "text": "Pihiti",
+      "start": 17910,
+      "end": 17916
+    },
+    {
+      "text": "Rata",
+      "start": 17917,
+      "end": 17921
+    },
+    {
+      "text": "Ruhuna",
+      "start": 18109,
+      "end": 18115
+    },
+    {
+      "text": "Seruvila",
+      "start": 18209,
+      "end": 18217
+    },
+    {
+      "text": "Matale",
+      "start": 18929,
+      "end": 18935
+    },
+    {
+      "text": "Vallipuram",
+      "start": 19239,
+      "end": 19249
+    },
+    {
+      "text": "Manipallava",
+      "start": 19617,
+      "end": 19628
+    },
+    {
+      "text": "Sri Lanka,[69",
+      "start": 20198,
+      "end": 20211
+    },
+    {
+      "text": "Sigiriya",
+      "start": 20874,
+      "end": 20882
+    },
+    {
+      "text": "The Kingdom of Polonnaruwa",
+      "start": 21396,
+      "end": 21422
+    },
+    {
+      "text": "The\nKingdom of Polonnaruwa",
+      "start": 21551,
+      "end": 21577
+    },
+    {
+      "text": "the Kingdom of\nRuhuna",
+      "start": 21694,
+      "end": 21715
+    },
+    {
+      "text": "Chola",
+      "start": 21756,
+      "end": 21761
+    },
+    {
+      "text": "Sri Lanka.[77",
+      "start": 21922,
+      "end": 21935
+    },
+    {
+      "text": "China",
+      "start": 21981,
+      "end": 21986
+    },
+    {
+      "text": "Wanghuitu",
+      "start": 22057,
+      "end": 22066
+    },
+    {
+      "text": "the Singhalese kingdom",
+      "start": 22228,
+      "end": 22250
+    },
+    {
+      "text": "Jaffna Kingdom",
+      "start": 22599,
+      "end": 22613
+    },
+    {
+      "text": "Tambralinga",
+      "start": 22750,
+      "end": 22761
+    },
+    {
+      "text": "Srivijaya",
+      "start": 22788,
+      "end": 22797
+    },
+    {
+      "text": "Sumatrans",
+      "start": 23120,
+      "end": 23129
+    },
+    {
+      "text": "Indonesia",
+      "start": 23131,
+      "end": 23140
+    },
+    {
+      "text": "Lucoes",
+      "start": 23145,
+      "end": 23151
+    },
+    {
+      "text": "Philippines",
+      "start": 23153,
+      "end": 23164
+    },
+    {
+      "text": "Sri Lanka.[81",
+      "start": 23171,
+      "end": 23184
+    },
+    {
+      "text": "Dambadeniya",
+      "start": 23197,
+      "end": 23208
+    },
+    {
+      "text": "Kingdom",
+      "start": 23276,
+      "end": 23283
+    },
+    {
+      "text": "Ceylon",
+      "start": 23414,
+      "end": 23420
+    },
+    {
+      "text": "the Kalinga Magha",
+      "start": 23437,
+      "end": 23454
+    },
+    {
+      "text": "the Dambadeniya Kingdom",
+      "start": 23629,
+      "end": 23652
+    },
+    {
+      "text": "Yapahuwa",
+      "start": 23846,
+      "end": 23854
+    },
+    {
+      "text": "Gampola",
+      "start": 24230,
+      "end": 24237
+    },
+    {
+      "text": "Sitawaka",
+      "start": 24791,
+      "end": 24799
+    },
+    {
+      "text": "Sithawaka",
+      "start": 24815,
+      "end": 24824
+    },
+    {
+      "text": "Vannimai",
+      "start": 24884,
+      "end": 24892
+    },
+    {
+      "text": "Vanni Nadu",
+      "start": 24915,
+      "end": 24925
+    },
+    {
+      "text": "Jaffna",
+      "start": 24991,
+      "end": 24997
+    },
+    {
+      "text": "Mullaitivu",
+      "start": 25187,
+      "end": 25197
+    },
+    {
+      "text": "Vanni",
+      "start": 25226,
+      "end": 25231
+    },
+    {
+      "text": "Colombo",
+      "start": 25670,
+      "end": 25677
+    },
+    {
+      "text": "Kandy",
+      "start": 25812,
+      "end": 25817
+    },
+    {
+      "text": "Batticaloa",
+      "start": 25950,
+      "end": 25960
+    },
+    {
+      "text": "Eastern Province",
+      "start": 25962,
+      "end": 25978
+    },
+    {
+      "text": "Jaffnapatnam",
+      "start": 26915,
+      "end": 26927
+    },
+    {
+      "text": "Great Britain",
+      "start": 27671,
+      "end": 27684
+    },
+    {
+      "text": "Netherlands",
+      "start": 27721,
+      "end": 27732
+    },
+    {
+      "text": "the Dutch\nEast Indies",
+      "start": 27743,
+      "end": 27764
+    },
+    {
+      "text": "Britain",
+      "start": 28035,
+      "end": 28042
+    },
+    {
+      "text": "Acta Eruditorum",
+      "start": 28265,
+      "end": 28280
+    },
+    {
+      "text": "the British Empire",
+      "start": 35149,
+      "end": 35167
+    },
+    {
+      "text": "the Cocos Islands",
+      "start": 35926,
+      "end": 35943
+    },
+    {
+      "text": "Singapore",
+      "start": 36376,
+      "end": 36385
+    },
+    {
+      "text": "Malaysia",
+      "start": 36390,
+      "end": 36398
+    },
+    {
+      "text": "London",
+      "start": 39533,
+      "end": 39539
+    },
+    {
+      "text": "Matara District",
+      "start": 44324,
+      "end": 44339
+    },
+    {
+      "text": "Ambalangoda",
+      "start": 44356,
+      "end": 44367
+    },
+    {
+      "text": "Galle District",
+      "start": 44371,
+      "end": 44385
+    },
+    {
+      "text": "Bandaranaike",
+      "start": 44527,
+      "end": 44539
+    },
+    {
+      "text": "Katunayaka",
+      "start": 44759,
+      "end": 44769
+    },
+    {
+      "text": "Pallekelle",
+      "start": 47918,
+      "end": 47928
+    },
+    {
+      "text": "Republic",
+      "start": 48509,
+      "end": 48517
+    },
+    {
+      "text": "The Democratic Socialist republic of Sri Lanka",
+      "start": 48518,
+      "end": 48564
+    },
+    {
+      "text": "France",
+      "start": 49488,
+      "end": 49494
+    },
+    {
+      "text": "Tamil Nadu",
+      "start": 52991,
+      "end": 53001
+    },
+    {
+      "text": "Canada",
+      "start": 53942,
+      "end": 53948
+    },
+    {
+      "text": "UK",
+      "start": 53954,
+      "end": 53956
+    },
+    {
+      "text": "Australia",
+      "start": 53958,
+      "end": 53967
+    },
+    {
+      "text": "Province",
+      "start": 54742,
+      "end": 54750
+    },
+    {
+      "text": "Killinochchi",
+      "start": 54761,
+      "end": 54773
+    },
+    {
+      "text": "Sri Lankan",
+      "start": 56019,
+      "end": 56029
+    },
+    {
+      "text": "Sri Lanka.[126",
+      "start": 58156,
+      "end": 58170
+    },
+    {
+      "text": "Maldives",
+      "start": 59200,
+      "end": 59208
+    }
+  ],
+  "ORG": [
+    {
+      "text": "Mahaweli Development",
+      "start": 9035,
+      "end": 9055
+    },
+    {
+      "text": "Theravada Buddhism",
+      "start": 17425,
+      "end": 17443
+    },
+    {
+      "text": "Christianity",
+      "start": 20428,
+      "end": 20440
+    },
+    {
+      "text": "Buddhism",
+      "start": 20653,
+      "end": 20661
+    },
+    {
+      "text": "the\nPandyan Dynasty",
+      "start": 22137,
+      "end": 22156
+    },
+    {
+      "text": "the Pandyan Dynasty",
+      "start": 22411,
+      "end": 22430
+    },
+    {
+      "text": "Ceylon National Congress",
+      "start": 29878,
+      "end": 29902
+    },
+    {
+      "text": "CNC",
+      "start": 29904,
+      "end": 29907
+    },
+    {
+      "text": "Swaraj",
+      "start": 30211,
+      "end": 30217
+    },
+    {
+      "text": "the Colombo Youth Sorting",
+      "start": 30433,
+      "end": 30458
+    },
+    {
+      "text": "League",
+      "start": 30486,
+      "end": 30492
+    },
+    {
+      "text": "Labour movement",
+      "start": 30494,
+      "end": 30509
+    },
+    {
+      "text": "the Jaffna\nYouth Congress",
+      "start": 30530,
+      "end": 30555
+    },
+    {
+      "text": "Donoughmore Commission",
+      "start": 30831,
+      "end": 30853
+    },
+    {
+      "text": "Soulbury Commission",
+      "start": 30878,
+      "end": 30897
+    },
+    {
+      "text": "the Board of ministers",
+      "start": 30971,
+      "end": 30993
+    },
+    {
+      "text": "The Marxist Lanka Sama Samaja Party",
+      "start": 31026,
+      "end": 31061
+    },
+    {
+      "text": "LSSP",
+      "start": 31063,
+      "end": 31067
+    },
+    {
+      "text": "the Youth Leagues",
+      "start": 31088,
+      "end": 31105
+    },
+    {
+      "text": "the State Council",
+      "start": 31208,
+      "end": 31225
+    },
+    {
+      "text": "the British Raj",
+      "start": 31695,
+      "end": 31710
+    },
+    {
+      "text": "The Soulbury Commission",
+      "start": 31936,
+      "end": 31959
+    },
+    {
+      "text": "Mahavamsa",
+      "start": 32343,
+      "end": 32352
+    },
+    {
+      "text": "The Soulbury\n",
+      "start": 32952,
+      "end": 32965
+    },
+    {
+      "text": "Soulbury",
+      "start": 33334,
+      "end": 33342
+    },
+    {
+      "text": "Commission",
+      "start": 33343,
+      "end": 33353
+    },
+    {
+      "text": "the D. S. Senanayake",
+      "start": 33573,
+      "end": 33593
+    },
+    {
+      "text": "the Japanese Navy",
+      "start": 34456,
+      "end": 34473
+    },
+    {
+      "text": "the Eastern Theatre",
+      "start": 35246,
+      "end": 35265
+    },
+    {
+      "text": "the Governing Party",
+      "start": 36215,
+      "end": 36234
+    },
+    {
+      "text": "the 'Lanka Regiment'",
+      "start": 36406,
+      "end": 36426
+    },
+    {
+      "text": "Indian National",
+      "start": 36447,
+      "end": 36462
+    },
+    {
+      "text": "the Colonial Office",
+      "start": 36722,
+      "end": 36741
+    },
+    {
+      "text": "the United National Party",
+      "start": 36978,
+      "end": 37003
+    },
+    {
+      "text": "UNP",
+      "start": 37005,
+      "end": 37008
+    },
+    {
+      "text": "the Sinhala Maha Sabha party",
+      "start": 37299,
+      "end": 37327
+    },
+    {
+      "text": "the Tamil Congress of\n",
+      "start": 37356,
+      "end": 37378
+    },
+    {
+      "text": "the Tamil Arasu Kachchi",
+      "start": 37680,
+      "end": 37703
+    },
+    {
+      "text": "Agriculture",
+      "start": 38684,
+      "end": 38695
+    },
+    {
+      "text": "Hartal",
+      "start": 38737,
+      "end": 38743
+    },
+    {
+      "text": "the Judicial Committee of the Privy Council",
+      "start": 39486,
+      "end": 39529
+    },
+    {
+      "text": "Janatha Vimukthi Peramuna",
+      "start": 40184,
+      "end": 40209
+    },
+    {
+      "text": "the Ceylon Communist Party",
+      "start": 40862,
+      "end": 40888
+    },
+    {
+      "text": "Wijeweera",
+      "start": 42225,
+      "end": 42234
+    },
+    {
+      "text": "the United Front of\n",
+      "start": 42581,
+      "end": 42601
+    },
+    {
+      "text": "government",
+      "start": 42976,
+      "end": 42986
+    },
+    {
+      "text": "Bandaranaike",
+      "start": 43051,
+      "end": 43063
+    },
+    {
+      "text": "JVP",
+      "start": 43254,
+      "end": 43257
+    },
+    {
+      "text": "Indian Air Force",
+      "start": 44776,
+      "end": 44792
+    },
+    {
+      "text": "Royal Ceylon Air Force",
+      "start": 45178,
+      "end": 45200
+    },
+    {
+      "text": "the Indo-Sri Lankan\n",
+      "start": 47162,
+      "end": 47182
+    },
+    {
+      "text": "the Patriotic Liberation\nOrganization",
+      "start": 47433,
+      "end": 47470
+    },
+    {
+      "text": "Deshapremi Janatha Viyaparaya—",
+      "start": 47472,
+      "end": 47502
+    },
+    {
+      "text": "DJV",
+      "start": 47512,
+      "end": 47515
+    },
+    {
+      "text": "Parliament",
+      "start": 47746,
+      "end": 47756
+    },
+    {
+      "text": "SLFP",
+      "start": 48831,
+      "end": 48835
+    },
+    {
+      "text": "the Tamil United Liberation Front",
+      "start": 49015,
+      "end": 49048
+    },
+    {
+      "text": "Westminster",
+      "start": 49399,
+      "end": 49410
+    },
+    {
+      "text": "TULF",
+      "start": 50554,
+      "end": 50558
+    },
+    {
+      "text": "the United Front",
+      "start": 51215,
+      "end": 51231
+    },
+    {
+      "text": "the Tamil Tigers",
+      "start": 51509,
+      "end": 51525
+    },
+    {
+      "text": "The International\n",
+      "start": 52048,
+      "end": 52066
+    },
+    {
+      "text": "Commission of Jurists",
+      "start": 52066,
+      "end": 52087
+    },
+    {
+      "text": "Amnesty International",
+      "start": 52089,
+      "end": 52110
+    },
+    {
+      "text": "LTTE",
+      "start": 52603,
+      "end": 52607
+    },
+    {
+      "text": "the People's\nLiberation Organization of Tamil Eelam",
+      "start": 52635,
+      "end": 52686
+    },
+    {
+      "text": "Tamil Eelam Liberation Army",
+      "start": 52688,
+      "end": 52715
+    },
+    {
+      "text": "the Tamil Eelam\nLiberation Organization",
+      "start": 52721,
+      "end": 52760
+    },
+    {
+      "text": "The Sri Lanka",
+      "start": 54456,
+      "end": 54469
+    },
+    {
+      "text": "Defence",
+      "start": 54894,
+      "end": 54901
+    },
+    {
+      "text": "the Sri Lankan Armed Forces",
+      "start": 54966,
+      "end": 54993
+    },
+    {
+      "text": "Liberation Tigers of Tamil Eelam",
+      "start": 55322,
+      "end": 55354
+    },
+    {
+      "text": "Tamil Tigers",
+      "start": 55356,
+      "end": 55368
+    },
+    {
+      "text": "the Tamil Tigers.[102][103",
+      "start": 55825,
+      "end": 55851
+    },
+    {
+      "text": "UNROW Human Rights Impact Litigation Clinic",
+      "start": 55892,
+      "end": 55935
+    },
+    {
+      "text": "Human\nRights Watch",
+      "start": 55937,
+      "end": 55955
+    },
+    {
+      "text": "Permanent People's Tribunal",
+      "start": 55960,
+      "end": 55987
+    },
+    {
+      "text": "National\nThowheeth Jama'ath",
+      "start": 57392,
+      "end": 57419
+    },
+    {
+      "text": "SLPP",
+      "start": 57831,
+      "end": 57835
+    }
+  ],
+  "EVENT": [
+    {
+      "text": "The Crisis of the Sixteenth Century",
+      "start": 3320,
+      "end": 3355
+    },
+    {
+      "text": "Wars of Succession",
+      "start": 3527,
+      "end": 3545
+    },
+    {
+      "text": "the Eighty Years'",
+      "start": 4217,
+      "end": 4234
+    },
+    {
+      "text": "the Kandyan Wars",
+      "start": 4303,
+      "end": 4319
+    },
+    {
+      "text": "a Civil War",
+      "start": 4982,
+      "end": 4993
+    },
+    {
+      "text": "the Napoleonic Wars",
+      "start": 27650,
+      "end": 27669
+    },
+    {
+      "text": "Kandyan War",
+      "start": 28206,
+      "end": 28217
+    },
+    {
+      "text": "the Uva Rebellion",
+      "start": 28395,
+      "end": 28412
+    },
+    {
+      "text": "The Second World War",
+      "start": 34144,
+      "end": 34164
+    },
+    {
+      "text": "World War II",
+      "start": 34233,
+      "end": 34245
+    },
+    {
+      "text": "World War II.[92",
+      "start": 36182,
+      "end": 36198
+    },
+    {
+      "text": "the\nanti-Tamil riots",
+      "start": 46941,
+      "end": 46961
+    },
+    {
+      "text": "the Eelam\n",
+      "start": 55034,
+      "end": 55044
+    },
+    {
+      "text": "the Sri Lankan Civil War",
+      "start": 55377,
+      "end": 55401
+    },
+    {
+      "text": "Eelam War IV",
+      "start": 55447,
+      "end": 55459
+    }
+  ],
+  "NORP": [
+    {
+      "text": "Mahāvamsa",
+      "start": 540,
+      "end": 549
+    },
+    {
+      "text": "Dipavamsa",
+      "start": 551,
+      "end": 560
+    },
+    {
+      "text": "Yakkhas",
+      "start": 725,
+      "end": 732
+    },
+    {
+      "text": "Sinhalese",
+      "start": 747,
+      "end": 756
+    },
+    {
+      "text": "Buddhism",
+      "start": 1122,
+      "end": 1130
+    },
+    {
+      "text": "Indian",
+      "start": 1188,
+      "end": 1194
+    },
+    {
+      "text": "Dravidian",
+      "start": 1269,
+      "end": 1278
+    },
+    {
+      "text": "Sri Lankan",
+      "start": 1292,
+      "end": 1302
+    },
+    {
+      "text": "South\n",
+      "start": 1487,
+      "end": 1493
+    },
+    {
+      "text": "Tamil",
+      "start": 1710,
+      "end": 1715
+    },
+    {
+      "text": "Chola",
+      "start": 1902,
+      "end": 1907
+    },
+    {
+      "text": "Tamils",
+      "start": 2450,
+      "end": 2456
+    },
+    {
+      "text": "the South Indian",
+      "start": 3293,
+      "end": 3309
+    },
+    {
+      "text": "Pandyans",
+      "start": 3310,
+      "end": 3318
+    },
+    {
+      "text": "Portuguese",
+      "start": 3581,
+      "end": 3591
+    },
+    {
+      "text": "Dutch",
+      "start": 4195,
+      "end": 4200
+    },
+    {
+      "text": "British",
+      "start": 4284,
+      "end": 4291
+    },
+    {
+      "text": "Kandyan",
+      "start": 4395,
+      "end": 4402
+    },
+    {
+      "text": "Hindu",
+      "start": 5426,
+      "end": 5431
+    },
+    {
+      "text": "Indomalayan",
+      "start": 7443,
+      "end": 7454
+    },
+    {
+      "text": "Asian",
+      "start": 7887,
+      "end": 7892
+    },
+    {
+      "text": "Post-Kandyan",
+      "start": 10147,
+      "end": 10159
+    },
+    {
+      "text": "Sri",
+      "start": 10188,
+      "end": 10191
+    },
+    {
+      "text": "Chinese",
+      "start": 10837,
+      "end": 10844
+    },
+    {
+      "text": "Vedda",
+      "start": 11735,
+      "end": 11740
+    },
+    {
+      "text": "Irish",
+      "start": 11853,
+      "end": 11858
+    },
+    {
+      "text": "Wanniyala-Aetto",
+      "start": 12912,
+      "end": 12927
+    },
+    {
+      "text": "Veddas",
+      "start": 12931,
+      "end": 12937
+    },
+    {
+      "text": "Balangoda Man",
+      "start": 13071,
+      "end": 13084
+    },
+    {
+      "text": "Buddhist",
+      "start": 13480,
+      "end": 13488
+    },
+    {
+      "text": "Mahavamsa",
+      "start": 13701,
+      "end": 13710
+    },
+    {
+      "text": "Nagas",
+      "start": 13740,
+      "end": 13745
+    },
+    {
+      "text": "Devas",
+      "start": 13750,
+      "end": 13755
+    },
+    {
+      "text": "Indo-Aryan",
+      "start": 13790,
+      "end": 13800
+    },
+    {
+      "text": "Pali",
+      "start": 13932,
+      "end": 13936
+    },
+    {
+      "text": "Thupavamsa",
+      "start": 13975,
+      "end": 13985
+    },
+    {
+      "text": "Burmese",
+      "start": 14100,
+      "end": 14107
+    },
+    {
+      "text": "Greek",
+      "start": 15394,
+      "end": 15399
+    },
+    {
+      "text": "Proto-Indo-\nEuropean",
+      "start": 15447,
+      "end": 15467
+    },
+    {
+      "text": "Naga",
+      "start": 15813,
+      "end": 15817
+    },
+    {
+      "text": "the Indo Aryans",
+      "start": 16405,
+      "end": 16420
+    },
+    {
+      "text": "are",
+      "start": 16458,
+      "end": 16461
+    },
+    {
+      "text": "Theravada",
+      "start": 16588,
+      "end": 16597
+    },
+    {
+      "text": "Maurya",
+      "start": 17177,
+      "end": 17183
+    },
+    {
+      "text": "Mauryan",
+      "start": 17467,
+      "end": 17474
+    },
+    {
+      "text": "Sanskrit",
+      "start": 17574,
+      "end": 17582
+    },
+    {
+      "text": "Maya Rata",
+      "start": 18036,
+      "end": 18045
+    },
+    {
+      "text": "South Indian",
+      "start": 18313,
+      "end": 18325
+    },
+    {
+      "text": "Dravidians",
+      "start": 18585,
+      "end": 18595
+    },
+    {
+      "text": "Mahanagan",
+      "start": 18963,
+      "end": 18972
+    },
+    {
+      "text": "Pallava",
+      "start": 19550,
+      "end": 19557
+    },
+    {
+      "text": "Brahmin",
+      "start": 19929,
+      "end": 19936
+    },
+    {
+      "text": "Ashvatthama",
+      "start": 19937,
+      "end": 19948
+    },
+    {
+      "text": "Roman",
+      "start": 20122,
+      "end": 20127
+    },
+    {
+      "text": "Western",
+      "start": 20288,
+      "end": 20295
+    },
+    {
+      "text": "Christian",
+      "start": 20463,
+      "end": 20472
+    },
+    {
+      "text": "Mahayanan",
+      "start": 20633,
+      "end": 20642
+    },
+    {
+      "text": "Pandiyan",
+      "start": 20751,
+      "end": 20759
+    },
+    {
+      "text": "Sinhala",
+      "start": 20950,
+      "end": 20957
+    },
+    {
+      "text": "Pandyan",
+      "start": 22101,
+      "end": 22108
+    },
+    {
+      "text": "Jaffna",
+      "start": 22491,
+      "end": 22497
+    },
+    {
+      "text": "Malay",
+      "start": 22733,
+      "end": 22738
+    },
+    {
+      "text": "Malayo-\nPolynesian",
+      "start": 23072,
+      "end": 23090
+    },
+    {
+      "text": "Muslim",
+      "start": 24349,
+      "end": 24355
+    },
+    {
+      "text": "Vanniar",
+      "start": 24963,
+      "end": 24970
+    },
+    {
+      "text": "the Kandy Nayakars",
+      "start": 25060,
+      "end": 25078
+    },
+    {
+      "text": "Europeans",
+      "start": 25420,
+      "end": 25429
+    },
+    {
+      "text": "Moors",
+      "start": 26133,
+      "end": 26138
+    },
+    {
+      "text": "Catholics",
+      "start": 27115,
+      "end": 27124
+    },
+    {
+      "text": "Buddhists",
+      "start": 27172,
+      "end": 27181
+    },
+    {
+      "text": "Hindus",
+      "start": 27183,
+      "end": 27189
+    },
+    {
+      "text": "Muslims",
+      "start": 27194,
+      "end": 27201
+    },
+    {
+      "text": "French",
+      "start": 27699,
+      "end": 27705
+    },
+    {
+      "text": "Lankan",
+      "start": 28345,
+      "end": 28351
+    },
+    {
+      "text": "European",
+      "start": 28885,
+      "end": 28893
+    },
+    {
+      "text": "German",
+      "start": 29094,
+      "end": 29100
+    },
+    {
+      "text": "the Eurasian Burghers",
+      "start": 29146,
+      "end": 29167
+    },
+    {
+      "text": "Burghers",
+      "start": 29404,
+      "end": 29412
+    },
+    {
+      "text": "Burgher",
+      "start": 29724,
+      "end": 29731
+    },
+    {
+      "text": "the Ceylon Tamils",
+      "start": 30074,
+      "end": 30091
+    },
+    {
+      "text": "Marxist",
+      "start": 31521,
+      "end": 31528
+    },
+    {
+      "text": "Ceylonese",
+      "start": 32130,
+      "end": 32139
+    },
+    {
+      "text": "Sinhalese-Tamil",
+      "start": 32364,
+      "end": 32379
+    },
+    {
+      "text": "Japanese",
+      "start": 34217,
+      "end": 34225
+    },
+    {
+      "text": "Colonial",
+      "start": 34391,
+      "end": 34399
+    },
+    {
+      "text": "Senanayake",
+      "start": 34641,
+      "end": 34651
+    },
+    {
+      "text": "English",
+      "start": 34819,
+      "end": 34826
+    },
+    {
+      "text": "Marxists",
+      "start": 35619,
+      "end": 35627
+    },
+    {
+      "text": "Sri Lankans",
+      "start": 36361,
+      "end": 36372
+    },
+    {
+      "text": "anti-British",
+      "start": 36434,
+      "end": 36446
+    },
+    {
+      "text": "Dominion",
+      "start": 36664,
+      "end": 36672
+    },
+    {
+      "text": "Tamil Nationalist",
+      "start": 37581,
+      "end": 37598
+    },
+    {
+      "text": "the Kandyan Sinhalese",
+      "start": 38380,
+      "end": 38401
+    },
+    {
+      "text": "the \"Indian Tamils",
+      "start": 38485,
+      "end": 38503
+    },
+    {
+      "text": "Left",
+      "start": 38770,
+      "end": 38774
+    },
+    {
+      "text": "Bandaranayake",
+      "start": 40280,
+      "end": 40293
+    },
+    {
+      "text": "Maoist",
+      "start": 40809,
+      "end": 40815
+    },
+    {
+      "text": "Karava",
+      "start": 41362,
+      "end": 41368
+    },
+    {
+      "text": "Durava",
+      "start": 41373,
+      "end": 41379
+    },
+    {
+      "text": "Jayewardene",
+      "start": 51731,
+      "end": 51742
+    },
+    {
+      "text": "Islamist",
+      "start": 57438,
+      "end": 57446
+    },
+    {
+      "text": "Sinhalese-\n",
+      "start": 57841,
+      "end": 57852
+    }
+  ],
+  "FAC": [
+    {
+      "text": "the\nIndo-Aryan Settlement",
+      "start": 370,
+      "end": 395
+    },
+    {
+      "text": "an Exclusive economic\nRama's Bridge",
+      "start": 6422,
+      "end": 6457
+    },
+    {
+      "text": "Yala National Park",
+      "start": 8461,
+      "end": 8479
+    },
+    {
+      "text": "The Wilpattu National Park",
+      "start": 8545,
+      "end": 8571
+    },
+    {
+      "text": "Silk Route",
+      "start": 16268,
+      "end": 16278
+    },
+    {
+      "text": "Tissa Maha",
+      "start": 18155,
+      "end": 18165
+    },
+    {
+      "text": "Vihara",
+      "start": 18166,
+      "end": 18172
+    },
+    {
+      "text": "Dighavapi Tank",
+      "start": 18174,
+      "end": 18188
+    },
+    {
+      "text": "Ruwanwelisaya",
+      "start": 18419,
+      "end": 18432
+    },
+    {
+      "text": "Aluvihara",
+      "start": 18918,
+      "end": 18927
+    },
+    {
+      "text": "the\nMaha Vihara",
+      "start": 20699,
+      "end": 20714
+    },
+    {
+      "text": "The Gadaladeniya Viharaya",
+      "start": 24444,
+      "end": 24469
+    },
+    {
+      "text": "The Lankatilaka Viharaya",
+      "start": 24527,
+      "end": 24551
+    },
+    {
+      "text": "The Temple of the Sacred Tooth Relic",
+      "start": 27488,
+      "end": 27524
+    },
+    {
+      "text": "the Jaffna-Colombo",
+      "start": 33222,
+      "end": 33240
+    },
+    {
+      "text": "Jaffna Prison",
+      "start": 43799,
+      "end": 43812
+    },
+    {
+      "text": "Bandaranaike\nInternational Airport",
+      "start": 44721,
+      "end": 44755
+    }
+  ],
+  "LOC": [
+    {
+      "text": "South Asia",
+      "start": 94,
+      "end": 104
+    },
+    {
+      "text": "Southeast Asia",
+      "start": 106,
+      "end": 120
+    },
+    {
+      "text": "the\nIndian Ocean",
+      "start": 125,
+      "end": 141
+    },
+    {
+      "text": "Island",
+      "start": 467,
+      "end": 473
+    },
+    {
+      "text": "Southern India",
+      "start": 1253,
+      "end": 1267
+    },
+    {
+      "text": "North",
+      "start": 2927,
+      "end": 2932
+    },
+    {
+      "text": "Indian",
+      "start": 5078,
+      "end": 5084
+    },
+    {
+      "text": "Plate",
+      "start": 5085,
+      "end": 5090
+    },
+    {
+      "text": "the\nIndo-Australian",
+      "start": 5141,
+      "end": 5160
+    },
+    {
+      "text": "the Indian Ocean",
+      "start": 5181,
+      "end": 5197
+    },
+    {
+      "text": "the Bay of Bengal",
+      "start": 5211,
+      "end": 5228
+    },
+    {
+      "text": "the Gulf of\nMannar",
+      "start": 5377,
+      "end": 5395
+    },
+    {
+      "text": "Palk Strait",
+      "start": 5400,
+      "end": 5411
+    },
+    {
+      "text": "Sri",
+      "start": 5655,
+      "end": 5658
+    },
+    {
+      "text": "the\nMahaweli River",
+      "start": 6152,
+      "end": 6170
+    },
+    {
+      "text": "Bambarakanda Falls",
+      "start": 6299,
+      "end": 6317
+    },
+    {
+      "text": "Dhanushkodi",
+      "start": 6721,
+      "end": 6732
+    },
+    {
+      "text": "the Gulf of",
+      "start": 6842,
+      "end": 6853
+    },
+    {
+      "text": "Mannar",
+      "start": 6902,
+      "end": 6908
+    },
+    {
+      "text": "the Palk Strait",
+      "start": 6926,
+      "end": 6941
+    },
+    {
+      "text": "Indian Ocean",
+      "start": 7147,
+      "end": 7159
+    },
+    {
+      "text": "the Gulf of Mannar",
+      "start": 7321,
+      "end": 7339
+    },
+    {
+      "text": "Jaffna Peninsula",
+      "start": 8097,
+      "end": 8113
+    },
+    {
+      "text": "Bundala",
+      "start": 8748,
+      "end": 8755
+    },
+    {
+      "text": "Hurulu Forest Reserve",
+      "start": 8757,
+      "end": 8778
+    },
+    {
+      "text": "the Kanneliya-Dediyagala-Nakiyadeniya",
+      "start": 8780,
+      "end": 8817
+    },
+    {
+      "text": "Sinharaja",
+      "start": 8848,
+      "end": 8857
+    },
+    {
+      "text": "Balangoda Man",
+      "start": 11089,
+      "end": 11102
+    },
+    {
+      "text": "Tarshish",
+      "start": 11970,
+      "end": 11978
+    },
+    {
+      "text": "South India",
+      "start": 12178,
+      "end": 12189
+    },
+    {
+      "text": "South India.[55",
+      "start": 12508,
+      "end": 12523
+    },
+    {
+      "text": "Uva",
+      "start": 12970,
+      "end": 12973
+    },
+    {
+      "text": "Africa",
+      "start": 13176,
+      "end": 13182
+    },
+    {
+      "text": "Vanga",
+      "start": 14690,
+      "end": 14695
+    },
+    {
+      "text": "Mahathitha",
+      "start": 15540,
+      "end": 15550
+    },
+    {
+      "text": "Manthota",
+      "start": 15552,
+      "end": 15560
+    },
+    {
+      "text": "Tambaparni",
+      "start": 15608,
+      "end": 15618
+    },
+    {
+      "text": "Siri Pada",
+      "start": 15938,
+      "end": 15947
+    },
+    {
+      "text": "Adam's Peak",
+      "start": 15950,
+      "end": 15961
+    },
+    {
+      "text": "Tamirabharani",
+      "start": 15965,
+      "end": 15978
+    },
+    {
+      "text": "Malwatu Oya",
+      "start": 16047,
+      "end": 16058
+    },
+    {
+      "text": "Aruvi Aru",
+      "start": 16074,
+      "end": 16083
+    },
+    {
+      "text": "the Persian Gulf.[65",
+      "start": 16340,
+      "end": 16360
+    },
+    {
+      "text": "Mahaweli",
+      "start": 17947,
+      "end": 17955
+    },
+    {
+      "text": "the Jaffna",
+      "start": 22694,
+      "end": 22704
+    },
+    {
+      "text": "Insular Southeast Asia",
+      "start": 22903,
+      "end": 22925
+    },
+    {
+      "text": "Southern",
+      "start": 40449,
+      "end": 40457
+    },
+    {
+      "text": "Central",
+      "start": 40462,
+      "end": 40469
+    },
+    {
+      "text": "Southern Province",
+      "start": 44437,
+      "end": 44454
+    },
+    {
+      "text": "Northern",
+      "start": 54733,
+      "end": 54741
+    },
+    {
+      "text": "the Elephant Pass",
+      "start": 54787,
+      "end": 54804
+    }
+  ]
+}
